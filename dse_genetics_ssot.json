@@ -1,0 +1,2187 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "curriculum": "HKDSE Biology (EDB Secondary 4–6 Curriculum and Assessment Guide)",
+    "model_cell": {
+      "diploid_2n": 6,
+      "haploid_n": 3,
+      "homologous_pair_count": 3,
+      "pairs": [
+        {
+          "pair_number": 1,
+          "length_class": "long",
+          "centromere_type": "metacentric",
+          "en": {
+            "label": "Pair 1 — Long (central centromere / metacentric)",
+            "description": "Long homologous autosomal pair with a centrally located centromere; used in the Pair Lab to show the stem height gene (Locus 1: T/t) on the upper arm and seed shape gene (Locus 2: R/r) on the lower arm."
+          },
+          "zh": {
+            "label": "第 1 對 — 長染色體對（著絲點位於中央）",
+            "description": "長型同源常染色體對，著絲點位於中央；在「同源染色體對實驗室」中於上臂標示莖高基因（基因座 1：T/t），下臂標示種子形狀基因（基因座 2：R/r）。"
+          }
+        },
+        {
+          "pair_number": 2,
+          "length_class": "medium",
+          "centromere_type": "submetacentric",
+          "en": {
+            "label": "Pair 2 — Medium (off-centre centromere / submetacentric)",
+            "description": "Medium-length homologous autosomal pair with an off-centre centromere (shorter upper arm, longer lower arm), clearly illustrating how homologous chromosomes share identical centromere positions."
+          },
+          "zh": {
+            "label": "第 2 對 — 中等染色體對（著絲點略偏離中央）",
+            "description": "中等長度同源常染色體對，著絲點略偏離中央（上臂較短、下臂較長），清晰展示同源染色體具備相同著絲點位置的特徵。"
+          }
+        },
+        {
+          "pair_number": 3,
+          "length_class": "short",
+          "centromere_type": "short_pair",
+          "en": {
+            "label": "Pair 3 — Short pair",
+            "description": "Short homologous autosomal pair completing the 2n = 6 diploid complement (3 distinct matching pairs)."
+          },
+          "zh": {
+            "label": "第 3 對 — 短染色體對",
+            "description": "短型同源常染色體對，與第 1、2 對合組完整的 2n = 6 二倍體染色體組（共 3 對形態各異的同源染色體）。"
+          }
+        }
+      ]
+    },
+    "en": {
+      "title": "HKDSE Genetics Terminology Visualizer — v2.0 Complete Edition",
+      "subtitle": "Interactive Multi-Scale, Cell-Cycle, Cell Differentiation & Molecular Pathway Reference for HKDSE Biology",
+      "syllabus_scope": "Compulsory Part: Cell Cycle and Division (Mitosis & Meiosis), Cell Differentiation & Differential Gene Expression, and Basic Genetics (DNA-to-Protein Molecular Pathway & Mendelian Inheritance). Strictly aligned with Hong Kong EDB / HKEAA terminology and marking-scheme phrasing.",
+      "model_cell_note": "Real human body cells have 2n = 46 chromosomes (23 homologous pairs) and real garden pea plants (Pisum sativum) have 2n = 14 chromosomes (7 pairs). To clearly demonstrate matching chromosome length, shape, and centromere position while remaining easily countable, this visualizer uses a simplified 2n = 6 diploid autosomal model cell with 3 distinct homologous pairs: Pair 1 is long with a central centromere (metacentric), Pair 2 is medium with an off-centre centromere (submetacentric), and Pair 3 is short (so a haploid gamete has n = 3 chromosomes, one from each pair). In the Pair Lab, Pair 1 carries two familiar HKDSE single-gene traits — stem height (alleles T = tall, t = short) on the upper arm and seed shape (alleles R = round, r = wrinkled) on the lower arm — purely to demonstrate gene loci, alleles, and crossing over on one homologous pair (note: in actual garden pea plants, these two genes reside on different chromosomes)."
+    },
+    "zh": {
+      "title": "香港中學文憑生物科遺傳學名詞視覺化工具 — v2.0 完整版",
+      "subtitle": "跨尺度、細胞週期、細胞分化與分子遺傳路徑互動參考",
+      "syllabus_scope": "必修部分：細胞週期與分裂（有絲分裂及減數分裂）、細胞分化與選擇性基因表現，以及基礎遺傳學（由 DNA 至蛋白質的分子路徑及孟德爾遺傳）。嚴格依循香港教育局（EDB）及考評局（HKEAA）術語及評分準則表述。",
+      "model_cell_note": "真實人類體細胞含有 2n = 46 條染色體（23 對同源染色體），而真實豌豆植物（Pisum sativum）則含有 2n = 14 條染色體（7 對）。為同時清晰展示同源染色體在長度、形狀及著絲點位置上的配對特徵並保持易於準確點算，本視覺化工具採用簡化的 2n = 6 二倍體常染色體模型細胞，內含 3 對形態各異的同源染色體：第 1 對為長染色體對（著絲點位於中央）、第 2 對為中等染色體對（著絲點偏離中央）、第 3 對為短染色體對（故單倍體配子含 n = 3 條染色體，每對各取一條）。在「同源染色體對實驗室」中，第 1 對同源染色體的上臂標示莖高基因（等位基因 T = 高莖、t = 矮莖），下臂標示種子形狀基因（等位基因 R = 圓形、r = 皺縮），藉此在同一對同源染色體上清晰展示基因座、等位基因及互換現象（註：真實豌豆植物中，這兩個基因實際位於不同染色體上）。"
+    }
+  },
+  "terms": [
+    {
+      "id": "dna",
+      "category": "core",
+      "scale_level": 5,
+      "color_token": "dna-teal",
+      "en": {
+        "name": "DNA (Deoxyribonucleic acid)",
+        "short_tag": "Double-helix hereditary molecule",
+        "definition": "A long double-stranded polynucleotide molecule arranged in a double helix, made of nucleotides containing four nitrogenous bases (A, T, C, G), that stores genetic information in its base sequence.",
+        "key_distinction": "DNA is the chemical molecule itself; a gene is only a specific segment along a DNA molecule, while a chromosome consists of DNA coiled around histone proteins (1 complete DNA molecule if unduplicated, or 2 if duplicated).",
+        "dse_tip": "In counting questions, 1 unduplicated chromosome = 1 double-stranded DNA molecule; 1 duplicated chromosome (2 sister chromatids) = 2 double-stranded DNA molecules.",
+        "when_observed": "Present in the nucleus throughout the entire cell cycle (as loose chromatin in interphase and condensed chromosomes during nuclear division)."
+      },
+      "zh": {
+        "name": "脫氧核糖核酸 (DNA)",
+        "short_tag": "雙螺旋遺傳分子",
+        "definition": "一種由核苷酸組成的雙鏈雙螺旋長鏈分子，含有四種含氮鹼基（A、T、C、G），透過鹼基序列儲存遺傳訊息。",
+        "key_distinction": "DNA 是化學分子本身；基因只是 DNA 分子上的特定片段，而染色體則是由 DNA 纏繞組蛋白構成的結構（未複製時含 1 條完整 DNA 分子，已複製時則含 2 條）。",
+        "dse_tip": "點算題必記：1 條未複製染色體 = 1 條雙鏈 DNA 分子；1 條已複製染色體（含 2 條姊妹染色單體）= 2 條雙鏈 DNA 分子。",
+        "when_observed": "於整個細胞週期均存在於細胞核內（間期呈鬆散染色質，核分裂期則捲縮成染色體）。"
+      }
+    },
+    {
+      "id": "gene",
+      "category": "core",
+      "scale_level": 5,
+      "color_token": "gene-emerald",
+      "en": {
+        "name": "Gene",
+        "short_tag": "Basic unit of heredity",
+        "definition": "A specific segment of DNA located at a fixed position (gene locus) on a chromosome, carrying a specific base sequence that codes for a polypeptide to control a particular characteristic.",
+        "key_distinction": "A gene controls a characteristic (e.g. stem height), whereas alleles (e.g. T and t) are alternative forms of that same gene. One chromosome carries hundreds to thousands of different genes.",
+        "dse_tip": "State 'codes for a polypeptide' (or protein) rather than saying a gene 'is' a protein. Never confuse 'gene' with 'allele' when comparing homologous chromosomes.",
+        "when_observed": "Exists permanently as a defined DNA segment along the chromosome across all cell-cycle stages; transcribed during interphase."
+      },
+      "zh": {
+        "name": "基因",
+        "short_tag": "遺傳的基本單位",
+        "definition": "位於染色體特定位置（基因座）上的一段特定 DNA 片段，其特定鹼基序列為一條多肽編碼，從而控制某一種特徵。",
+        "key_distinction": "基因控制某一種特徵（例如莖的高度），而等位基因（例如 T 與 t）則是同一基因的不同形式。一條染色體上載有成百上千個不同的基因。",
+        "dse_tip": "答題應寫明基因「為多肽（或蛋白質）編碼」，切忌說基因本身是蛋白質；比較同源染色體時，切勿混淆「基因」與「等位基因」。",
+        "when_observed": "在細胞週期各階段均固定存在於染色體的 DNA 序列上；主要於間期進行轉錄（繼而經轉譯合成多肽）。"
+      }
+    },
+    {
+      "id": "allele",
+      "category": "core",
+      "scale_level": 6,
+      "color_token": "allele-amber",
+      "en": {
+        "name": "Allele",
+        "short_tag": "Alternative form of a gene",
+        "definition": "An alternative form of the same gene occupying the same gene locus on a pair of homologous chromosomes, differing slightly in its DNA base sequence and potentially producing contrasting phenotypes.",
+        "key_distinction": "Alleles (e.g. dominant T and recessive t) are versions of the SAME gene at the SAME locus, NOT two different genes. A diploid individual carries two alleles for each gene (either homozygous TT/tt or heterozygous Tt).",
+        "dse_tip": "In HKEAA marking schemes, always mention 'alternative form of the same gene' AND 'at the same gene locus on homologous chromosomes'.",
+        "when_observed": "Identified at the molecular base-sequence level on homologous chromosomes; alleles segregate into different gametes during meiosis."
+      },
+      "zh": {
+        "name": "等位基因",
+        "short_tag": "同一基因的不同形式",
+        "definition": "位於同源染色體上同一基因座、屬同一基因的不同形式；它們的 DNA 鹼基序列略有差異，並可能導致不同的表現型。",
+        "key_distinction": "等位基因（例如顯性 T 和隱性 t）是「同一基因」位於「同一基因座」的不同版本，而非兩個不同的基因。二倍體生物就每個基因各具兩個等位基因（純合 TT/tt 或雜合 Tt）。",
+        "dse_tip": "考評局評分準則高頻關鍵字：必須同時點出「同一基因的不同形式」及「位於同源染色體上的同一基因座」。",
+        "when_observed": "從同源染色體對應基因座的鹼基序列差異可辨識；於減數分裂時分離至不同配子。"
+      }
+    },
+    {
+      "id": "chromatin",
+      "category": "core",
+      "scale_level": 4,
+      "color_token": "chromatin-violet",
+      "en": {
+        "name": "Chromatin",
+        "short_tag": "Uncoiled DNA–histone threads",
+        "definition": "The long, thin, uncoiled thread-like network of DNA coiled around histone proteins inside the nucleus during interphase.",
+        "key_distinction": "Chromatin and chromosomes are chemically IDENTICAL (both are DNA + histone proteins). Chromatin is the loose, extended state needed for DNA replication and transcription, so individual X-shapes are not visible under a light microscope.",
+        "dse_tip": "When asked how chromatin differs from chromosomes, state 'same chemical composition, different degree of coiling/condensation and different stage of the cell cycle'.",
+        "when_observed": "Observed throughout interphase (both before and after DNA replication) before prophase condensation begins."
+      },
+      "zh": {
+        "name": "染色質",
+        "short_tag": "鬆散絲狀的 DNA 與組蛋白",
+        "definition": "在間期細胞核內呈現的細長、鬆散絲狀網絡，由 DNA 纏繞著組蛋白構成。",
+        "key_distinction": "染色質與染色體的化學成分完全相同（均由 DNA 及組蛋白組成）。染色質處於鬆散伸展狀態，有利進行 DNA 複製及轉錄，因此在光學顯微鏡下未能看見獨立的 X 形染色體。",
+        "dse_tip": "如題目問染色質與染色體的分別，必須答出「化學成分相同，但捲縮（凝縮）程度及出現的細胞週期階段不同」。",
+        "when_observed": "見於整個間期（不論 DNA 複製前或複製後），直至前期開始捲縮變短變粗為止。"
+      }
+    },
+    {
+      "id": "chromosome",
+      "category": "core",
+      "scale_level": 3,
+      "color_token": "chromosome-indigo",
+      "en": {
+        "name": "Chromosome",
+        "short_tag": "Condensed DNA–histone structure",
+        "definition": "A discrete, tightly coiled, short and thick rod- or X-shaped structure formed by condensation of chromatin (DNA coiled around histone proteins) during nuclear division, carrying many genes in a linear sequence.",
+        "key_distinction": "A chromosome can exist in an unduplicated form (1 DNA molecule, 1 centromere) OR a duplicated X-shaped form (2 sister chromatids joined at 1 centromere, 2 DNA molecules). Count chromosomes strictly by counting centromeres!",
+        "dse_tip": "GOLDEN HKDSE RULE: Number of chromosomes ALWAYS equals the number of centromeres. One X-shaped structure is ONE duplicated chromosome, never two!",
+        "when_observed": "Clearly visible as discrete rod/X structures under a light microscope during nuclear division (prophase, metaphase, anaphase, telophase of mitosis and meiosis)."
+      },
+      "zh": {
+        "name": "染色體",
+        "short_tag": "高度捲縮的 DNA 與組蛋白結構",
+        "definition": "於核分裂期間，由染色質（纏繞著組蛋白的 DNA）高度捲縮、變短及變粗而成的獨立棒狀或 X 形結構，線性排列著多個基因。",
+        "key_distinction": "染色體可呈未複製形態（1 條 DNA 分子、1 個著絲點）或已複製的 X 形形態（2 條姊妹染色單體於 1 個著絲點相連、2 條 DNA 分子）。點算染色體數目必以著絲點數目為準！",
+        "dse_tip": "文憑試黃金法則：染色體數目永遠等於著絲點數目。一個 X 形結構只計作「1 條已複製染色體」，絕非 2 條！",
+        "when_observed": "於有絲分裂及減數分裂的核分裂期（前期、中期、後期、末期），在光學顯微鏡下清晰可見。"
+      }
+    },
+    {
+      "id": "sister_chromatids",
+      "category": "core",
+      "scale_level": 3,
+      "color_token": "sister-sky",
+      "en": {
+        "name": "Sister chromatids",
+        "short_tag": "Twin halves of 1 duplicated chromosome",
+        "definition": "The two copies of a single chromosome produced by DNA replication (genetically identical prior to any crossing over or mutation) and held together at one shared centromere until anaphase of mitosis (or anaphase II of meiosis).",
+        "key_distinction": "Sister chromatids belong to ONE single chromosome (sharing 1 centromere) and are genetically identical right after replication (barring mutation). Once the centromere splits in anaphase, they immediately become separate daughter chromosomes (sister chromatids = 0).",
+        "dse_tip": "Watch the Meiosis trap: after crossing over between non-sister chromatids in Prophase I, sister chromatids of the same chromosome may no longer be 100% genetically identical!",
+        "when_observed": "Present from after DNA replication (late interphase) through prophase and metaphase of mitosis (and through meiosis I up to metaphase II); disappear immediately when centromeres split in anaphase / anaphase II."
+      },
+      "zh": {
+        "name": "姊妹染色單體",
+        "short_tag": "單條已複製染色體的兩條副本",
+        "definition": "由同一條染色體經 DNA 複製而產生的兩條副本（在發生互換或突變前遺傳上完全相同），由同一個著絲點連接在一起，直至有絲分裂後期（或減數分裂後期 II）分離為止。",
+        "key_distinction": "姊妹染色單體同屬「1 條染色體」（共用 1 個著絲點），在 DNA 複製後（無突變情況下）遺傳上完全相同。一旦著絲點在後期分裂，它們立即各自成為獨立的子染色體（不再稱為姊妹染色單體）。",
+        "dse_tip": "減數分裂高頻陷阱：在減數分裂前期 I 發生互換後，同一條染色體的兩條姊妹染色單體可能因部分片段與非姊妹染色單體交換而不再完全相同！",
+        "when_observed": "存在於 DNA 複製後（間期後期）至有絲分裂前期及中期（以及減數分裂 I 至中期 II）；於後期／後期 II 著絲點分裂的一刻即消失。"
+      }
+    },
+    {
+      "id": "homologous_chromosomes",
+      "category": "core",
+      "scale_level": 2,
+      "color_token": "homologous-duo",
+      "en": {
+        "name": "Homologous chromosomes",
+        "short_tag": "Matching paternal + maternal pair",
+        "definition": "A pair of chromosomes in a diploid cell — one inherited from the father (paternal) and one from the mother (maternal) — that have the same length, shape, and centromere position, and carry genes controlling the same characteristics at the same gene loci.",
+        "key_distinction": "A homologous pair consists of TWO separate chromosomes (2 centromeres), NOT one X-shaped chromosome. They carry genes for the same characteristics at corresponding loci, but may carry the same alleles (e.g. T and T) or different alleles (e.g. T and t).",
+        "dse_tip": "For full HKEAA marks, state: (1) one paternal and one maternal; (2) same length, shape and centromere position (applies to autosomes; X and Y sex chromosomes in males differ in size); (3) carry genes for the same characteristics at the same loci (may carry same or different alleles).",
+        "when_observed": "Present in all diploid cells (2n), including body (somatic) cells and gamete-producing cells. They pair up closely during Prophase I of meiosis and separate in Anaphase I, but do NOT pair up during mitosis."
+      },
+      "zh": {
+        "name": "同源染色體",
+        "short_tag": "父源與母源配對染色體",
+        "definition": "二倍體細胞中成對出現的兩條染色體（一條來自父本、一條來自母本），它們的長度、形狀及著絲點位置相同，並在相同的基因座上載有控制相同特徵的基因。",
+        "key_distinction": "一對同源染色體由「2 條獨立染色體」（2 個著絲點）組成，絕非 1 個 X 形結構。它們於對應基因座控制相同特徵，但所載的等位基因可以相同（如 T 與 T）或不同（如 T 與 t）。",
+        "dse_tip": "考評局滿分要點：(1) 一條父源、一條母源；(2) 長度、形狀及著絲點位置相同（適用於常染色體；男性的 X 與 Y 性染色體大小不同）；(3) 在相同基因座上載有控制相同特徵的基因（等位基因可相同或不同）。",
+        "when_observed": "存在於所有二倍體細胞（2n）中，包括體細胞及產生配子的細胞。在減數分裂前期 I 會兩兩配對並於後期 I 分離，但在有絲分裂中不會配對。"
+      }
+    },
+    {
+      "id": "histone_protein",
+      "category": "bridge",
+      "scale_level": 4,
+      "color_token": "histone-slate",
+      "en": {
+        "name": "Histone protein",
+        "short_tag": "DNA packaging spool protein",
+        "definition": "Basic structural proteins around which long DNA molecules coil to form chromatin fibres and allow compact packaging into chromosomes during nuclear division.",
+        "key_distinction": "Histone proteins provide structural packaging and support; they do NOT store genetic information — genetic information is stored exclusively in the base sequence of DNA.",
+        "dse_tip": "For HKDSE exam answers, write clearly that chromatin and chromosomes consist of 'DNA coiled around proteins (histones)' — never say that chromosomes are made of DNA alone.",
+        "when_observed": "Associated with nuclear DNA throughout the entire cell cycle in both uncoiled chromatin and condensed chromosomes."
+      },
+      "zh": {
+        "name": "組蛋白",
+        "short_tag": "纏繞包裝 DNA 的蛋白質",
+        "definition": "一種結構蛋白質，長鏈狀 DNA 分子纏繞在其外圍形成染色質，並協助在核分裂時進一步緊密捲縮成染色體。",
+        "key_distinction": "組蛋白只負責結構支撐與包裝，並不儲存遺傳訊息；遺傳訊息完全儲存在 DNA 的鹼基序列之中。",
+        "dse_tip": "文憑試答題應清晰寫明染色質及染色體由「DNA 纏繞蛋白質（組蛋白）」組成——切忌漏寫蛋白質而只答 DNA。",
+        "when_observed": "於整個細胞週期均與細胞核內的 DNA 結合，同時存在於染色質及染色體中。"
+      }
+    },
+    {
+      "id": "centromere",
+      "category": "bridge",
+      "scale_level": 3,
+      "color_token": "centromere-gold",
+      "en": {
+        "name": "Centromere",
+        "short_tag": "Attachment waist & chromosome counter",
+        "definition": "The constricted region on a chromosome that holds two sister chromatids together in a duplicated chromosome and serves as the attachment point for spindle fibres during nuclear division.",
+        "key_distinction": "The centromere is the definitive counting anchor: 1 centromere = 1 chromosome. When the centromere divides in anaphase (or anaphase II), sister chromatids immediately become independent daughter chromosomes.",
+        "dse_tip": "Whenever a diagram looks confusing (interphase, metaphase, or anaphase), put your finger on every centromere and count them — that exact number is ALWAYS the chromosome count.",
+        "when_observed": "Present on every chromosome at all stages; visibly constricted at the junction of sister chromatids during prophase and metaphase, and splits during anaphase (or anaphase II of meiosis)."
+      },
+      "zh": {
+        "name": "著絲點",
+        "short_tag": "連接點兼染色體點算基準",
+        "definition": "染色體上收縮的區域，在已複製染色體中把兩條姊妹染色單體連接在一起，並在核分裂期間作為紡錘絲的附著點。",
+        "key_distinction": "著絲點是點算染色體的絕對基準：1 個著絲點 = 1 條染色體。當著絲點於後期（或後期 II）分裂時，姊妹染色單體即刻變成獨立的子染色體。",
+        "dse_tip": "遇到任何令人眼花繚亂的分裂圖（間期、中期或後期），只需逐一點算著絲點數目——所得數字必定等於染色體數目。",
+        "when_observed": "每條染色體在各階段均具 1 個著絲點；在前期及中期於姊妹染色單體交界處清晰可見，並於後期（或減數分裂後期 II）一分為二。"
+      }
+    },
+    {
+      "id": "gene_locus",
+      "category": "bridge",
+      "scale_level": 5,
+      "color_token": "locus-fuchsia",
+      "en": {
+        "name": "Gene locus (plural: gene loci)",
+        "short_tag": "Fixed street address of a gene",
+        "definition": "The specific, fixed physical position occupied by a particular gene along a chromosome.",
+        "key_distinction": "A gene locus is the 'address', whereas alleles are the alternative 'versions' occupying that same address on homologous chromosomes. Different genes occupy different loci.",
+        "dse_tip": "Use the exact phrase 'at the same gene locus on homologous chromosomes' whenever defining alleles or homologous chromosomes.",
+        "when_observed": "A fixed spatial coordinate along a chromosome arm across all stages; aligned side-by-side between homologous chromosomes during Meiosis Prophase I."
+      },
+      "zh": {
+        "name": "基因座",
+        "short_tag": "基因在染色體上的固定位置",
+        "definition": "某特定基因在染色體上所佔據的特定固定位置。",
+        "key_distinction": "基因座猶如「地址」，而等位基因則是同源染色體上佔據同一「地址」的不同「版本」。不同的基因位於不同的基因座上。",
+        "dse_tip": "定義「等位基因」或「同源染色體」時，務必寫出「位於同源染色體上的同一基因座」這個考評局標準表述。",
+        "when_observed": "為染色體臂上恆定不變的相對位置；於減數分裂前期 I 同源染色體配對時，對應的基因座會精準並排。"
+      }
+    },
+    {
+      "id": "non_sister_chromatids",
+      "category": "bridge",
+      "scale_level": 2,
+      "color_token": "nonsister-coral",
+      "en": {
+        "name": "Non-sister chromatids",
+        "short_tag": "Chromatids from opposite homologues",
+        "definition": "One chromatid from the paternal chromosome and one chromatid from the maternal chromosome of a homologous pair (attached to two different centromeres).",
+        "key_distinction": "Unlike sister chromatids (which share 1 centromere on the same chromosome), non-sister chromatids belong to two different chromosomes of a homologous pair and may carry different alleles (e.g. T vs t). Crossing over occurs ONLY between non-sister chromatids!",
+        "dse_tip": "Exam gold phrase: 'Crossing over is the exchange of corresponding segments between non-sister chromatids of homologous chromosomes during Prophase I of meiosis.'",
+        "when_observed": "Clearly distinguishable whenever homologous chromosomes are duplicated, especially during Prophase I of meiosis when crossing over occurs."
+      },
+      "zh": {
+        "name": "非姊妹染色單體",
+        "short_tag": "來自一對同源染色體不同成員的染色單體",
+        "definition": "在一對已複製的同源染色體中，一條來自父源染色體的染色單體與另一條來自母源染色體的染色單體（分別連接於兩個不同的著絲點）。",
+        "key_distinction": "與共用同一個著絲點的姊妹染色單體不同，非姊妹染色單體分屬同源染色體對中的兩條不同染色體，可載有不同等位基因（如 T 與 t）。互換只會發生在非姊妹染色單體之間！",
+        "dse_tip": "文憑試滿分句式：「互換是指在減數分裂前期 I，同源染色體的非姊妹染色單體之間交換對應的 DNA 片段。」",
+        "when_observed": "當同源染色體處於已複製狀態時可作區分，尤其於減數分裂前期 I 發生互換時最為關鍵。"
+      }
+    },
+    {
+      "id": "ploidy_state",
+      "category": "bridge",
+      "scale_level": 1,
+      "color_token": "ploidy-navy",
+      "en": {
+        "name": "Ploidy (Diploid 2n / Haploid n) & Duplication State",
+        "short_tag": "Sets of chromosomes vs replication state",
+        "definition": "Ploidy refers to the number of sets of chromosomes in a cell: diploid (2n) cells have two sets (homologous pairs; 2n = 6 with 3 pairs in our model), whereas haploid (n) gametes have one set (n = 3, one chromosome from each of the 3 pairs, with no homologous pairs). Duplication state refers to whether each chromosome has 1 DNA molecule (unduplicated) or 2 sister chromatids (duplicated).",
+        "key_distinction": "Ploidy (2n vs n) and duplication state (unduplicated vs duplicated) are completely independent! A diploid cell (2n = 6) remains diploid (2n = 6) both before and after DNA replication — replication changes DNA amount (2C → 4C), NOT ploidy.",
+        "dse_tip": "Never say a cell becomes '4n' after DNA replication in interphase! After replication, a diploid cell still has 2n = 6 chromosomes (each simply duplicated into 2 sister chromatids).",
+        "when_observed": "Diploid (2n) characterizes body cells and zygotes; haploid (n) characterizes gametes produced by meiosis. Duplication state alternates across the cell cycle."
+      },
+      "zh": {
+        "name": "倍性（二倍體 2n／單倍體 n）與複製狀態",
+        "short_tag": "染色體組數與是否已複製",
+        "definition": "倍性指細胞內染色體的組數：二倍體（2n）細胞含有兩組染色體（成對同源染色體；本模型為 2n = 6，共 3 對），單倍體（n）配子則只含一組染色體（n = 3，從 3 對中各取一條，不含同源染色體對）。複製狀態則指每條染色體是未複製（1 條 DNA）或已複製（2 條姊妹染色單體）。",
+        "key_distinction": "倍性（2n 與 n）及複製狀態（未複製與已複製）是兩個完全獨立的概念！二倍體細胞（2n = 6）在 DNA 複製前後依然是二倍體（2n = 6）——複製只改變 DNA 含量（2C → 4C），並不改變倍性。",
+        "dse_tip": "切忌在間期 DNA 複製後把細胞寫成「4n」！複製後二倍體細胞仍是 2n = 6 條染色體，只是每條由未複製變成含 2 條姊妹染色單體的已複製形態。",
+        "when_observed": "體細胞及受精卵屬二倍體（2n）；經減數分裂產生的配子屬單倍體（n）。複製狀態則隨細胞週期交替轉變。"
+      }
+    },
+    {
+      "id": "cell_differentiation",
+      "category": "bridge",
+      "scale_level": 1,
+      "color_token": "diff-cyan",
+      "en": {
+        "name": "Cell Differentiation & Differential Gene Expression",
+        "short_tag": "Same DNA, different genes switched on",
+        "definition": "The process by which unspecialised cells (originating from a single zygote via mitotic cell division) develop into specialised cell types with distinct structures and functions because different subsets of genes are expressed (switched on or off) to produce different proteins.",
+        "key_distinction": "Nucleated body cells from different organs of the same individual (e.g. pancreatic islet cells, salivary gland cells, skeletal muscle cells) contain the EXACT SAME DNA and identical complete set of genes — they differ in which genes are switched on or off, NOT in which genes they possess.",
+        "dse_tip": "HKEAA marking-scheme formula: (1) all nucleated body cells derive from the same zygote by mitosis → identical genes; (2) different genes are expressed (switched on/off) → different proteins synthesised → different structures and functions. (Note: mature mammalian red blood cells lose their nuclei as an exception.)",
+        "when_observed": "Occurs throughout embryonic development, growth, and tissue renewal in multicellular organisms, producing distinct specialised tissues and organs."
+      },
+      "zh": {
+        "name": "細胞分化與選擇性基因表現",
+        "short_tag": "DNA 完全相同，開啟不同基因組合",
+        "definition": "由同一個受精卵經有絲細胞分裂產生的未特化細胞，因不同組合的基因被表現（開啟或關閉）以合成不同蛋白質，從而發展成具不同結構與功能的特化細胞的過程。",
+        "key_distinction": "同一個體內不同器官的具細胞核體細胞（例如胰島細胞、唾液腺細胞、骨骼肌細胞）均含有完全相同的 DNA 及同一套完整基因——它們的差異源於所開啟或關閉的基因組合不同，而非所擁有的基因不同。",
+        "dse_tip": "考評局滿分公式：(1) 所有具細胞核體細胞由同一受精卵經有絲分裂衍生 → 基因完全相同；(2) 不同基因被選擇性表現（開啟／關閉）→ 合成不同蛋白質 → 形成不同結構與功能。（註：成熟哺乳動物紅血球失去細胞核屬例外情況。）",
+        "when_observed": "貫穿多細胞生物的胚胎發育、生長及組織更新過程，形成各種特化組織及器官。"
+      }
+    },
+    {
+      "id": "genotype_phenotype",
+      "category": "bridge",
+      "scale_level": 6,
+      "color_token": "pheno-orange",
+      "en": {
+        "name": "Genotype & Phenotype",
+        "short_tag": "Allele combination → protein → observable trait",
+        "definition": "Genotype is the specific genetic make-up (combination of alleles, e.g. TT, Tt, or tt) of an organism for a characteristic; phenotype is the observable physical or biochemical characteristic (e.g. tall or short stem) determined by the proteins/enzymes produced from those alleles (and influenced by the environment).",
+        "key_distinction": "An allele (DNA sequence) is NOT the physical trait itself: DNA is transcribed into mRNA codons in the nucleus and translated into a polypeptide's amino acid sequence at ribosomes, which folds into a specific 3D protein/enzyme shape. In heterozygous Tt, allele t is still present and unchanged, but functional enzyme produced from dominant allele T is sufficient to give the dominant phenotype.",
+        "dse_tip": "To score full marks on molecular-to-Mendelian bridge questions, trace all 4 links cleanly: DNA base sequence → mRNA codon sequence → amino acid sequence → 3D protein/enzyme shape (active site) → phenotype.",
+        "when_observed": "Genotype is fixed in the cell's DNA from fertilisation onwards; phenotype is expressed as genes are transcribed and translated into functional proteins and enzymes."
+      },
+      "zh": {
+        "name": "基因型與表現型",
+        "short_tag": "等位基因組合 → 蛋白質 → 可觀察特徵",
+        "definition": "基因型指生物就某項特徵所擁有的特定遺傳組成（等位基因組合，例如 TT、Tt 或 tt）；表現型則是該生物實際表現出來的可觀察形態或生化特徵（例如高莖或矮莖），由等位基因所編碼的蛋白質／酶（並受環境影響）決定。",
+        "key_distinction": "等位基因（DNA 序列）本身並非表現型特徵：DNA 先在細胞核轉錄成 mRNA 密碼子，再於核糖體轉譯成特定氨基酸序列的多肽，最後摺疊成特定三維形狀的蛋白質／酶。在雜合子 Tt 中，隱性等位基因 t 依然完整存在且未被改變，只因單一顯性等位基因 T 所產生的功能性酶已足以表現顯性特徵。",
+        "dse_tip": "解答分子遺傳銜接孟德爾遺傳的題目時，務必順序列出四環：DNA 鹼基序列 → mRNA 密碼子序列 → 氨基酸序列 → 蛋白質／酶的三維形狀（活性部位）→ 表現型。",
+        "when_observed": "基因型自受精一刻起即固定於細胞 DNA 內；表現型則隨基因轉錄及轉譯合成功能性蛋白質及酶而展現。"
+      }
+    }
+  ],
+  "scale_levels": [
+    {
+      "level": 1,
+      "term_ids": ["ploidy_state", "homologous_chromosomes", "cell_differentiation"],
+      "en": {
+        "title": "Level 1: Nucleus of a Diploid Cell (2n = 6)",
+        "subtitle": "3 homologous pairs — diploid vs haploid, duplication state & cell differentiation",
+        "caption": "Inside the nucleus of our simplified 2n = 6 diploid model cell, chromosomes exist in 3 matching homologous pairs — Pair 1 (long, central centromere), Pair 2 (medium, off-centre centromere), and Pair 3 (short) — one paternal set and one maternal set (shown condensed and duplicated for visual clarity). Every nucleated body cell of the same individual inherits this exact same complete set of chromosomes and genes via mitosis.",
+        "scale_label": "Cell Nucleus (~5–10 µm)"
+      },
+      "zh": {
+        "title": "第 1 層：二倍體細胞核（2n = 6）",
+        "subtitle": "3 對同源染色體 — 二倍體、單倍體、複製狀態與細胞分化",
+        "caption": "在簡化的 2n = 6 二倍體模型細胞核內，染色體呈 3 對配對的同源染色體——第 1 對（長型、著絲點居中）、第 2 對（中型、著絲點偏離中央）及第 3 對（短型），分別來自父本組和母本組（此處以捲縮的已複製形態繪示以便清晰辨認）。同一個體內所有具細胞核的體細胞均透過有絲分裂繼承這套完全相同的染色體與基因。",
+        "scale_label": "細胞核（約 5–10 微米）"
+      }
+    },
+    {
+      "level": 2,
+      "term_ids": ["homologous_chromosomes", "non_sister_chromatids", "chromosome"],
+      "en": {
+        "title": "Level 2: Homologous Chromosome Pair",
+        "subtitle": "Paternal + maternal chromosomes (2 centromeres, 2 chromosomes)",
+        "caption": "Zooming into Pair 1 (the long pair with a central centromere) shows two separate chromosomes — one paternal (blue) and one maternal (coral) — with identical length, shape, centromere position, and gene loci. Chromatids from opposite homologues are non-sister chromatids.",
+        "scale_label": "Chromosome Pair (~2–5 µm)"
+      },
+      "zh": {
+        "title": "第 2 層：一對同源染色體",
+        "subtitle": "父源＋母源染色體（2 個著絲點、2 條染色體）",
+        "caption": "放大第 1 對同源染色體（著絲點位於中央的長染色體對），可見兩條獨立染色體（父源藍色、母源珊瑚色），長度、形狀、著絲點位置及基因座皆相同；分屬兩條同源染色體的染色單體稱為非姊妹染色單體。",
+        "scale_label": "染色體對（約 2–5 微米）"
+      }
+    },
+    {
+      "level": 3,
+      "term_ids": ["chromosome", "sister_chromatids", "centromere"],
+      "en": {
+        "title": "Level 3: Single Duplicated Chromosome",
+        "subtitle": "2 sister chromatids joined at 1 centromere = 1 chromosome",
+        "caption": "Isolating just the paternal chromosome reveals one X-shaped duplicated chromosome: two sister chromatids joined at a single centromere. Despite having two DNA molecules, it counts strictly as ONE chromosome.",
+        "scale_label": "Single Chromosome (~1–3 µm)"
+      },
+      "zh": {
+        "title": "第 3 層：單條已複製染色體",
+        "subtitle": "2 條姊妹染色單體連於 1 個著絲點 = 1 條染色體",
+        "caption": "單獨觀察父源染色體，呈現 1 個 X 形已複製染色體：兩條姊妹染色單體在 1 個著絲點處相連。儘管含有 2 條 DNA 分子，仍嚴格計作「1 條染色體」。",
+        "scale_label": "單條染色體（約 1–3 微米）"
+      }
+    },
+    {
+      "level": 4,
+      "term_ids": ["chromatin", "histone_protein", "dna"],
+      "en": {
+        "title": "Level 4: Chromatin Fibre (DNA + Histone Proteins)",
+        "subtitle": "Same chemical material as chromosomes, uncoiled in interphase",
+        "caption": "Unwinding a chromatid arm reveals chromatin: a continuous double-stranded DNA molecule coiled around histone proteins. Tight coiling forms visible chromosomes in division; uncoiling forms thread-like chromatin in interphase.",
+        "scale_label": "Chromatin (~10 nm fibre)"
+      },
+      "zh": {
+        "title": "第 4 層：染色質（DNA 纏繞組蛋白）",
+        "subtitle": "與染色體化學成分完全相同，間期呈鬆散絲狀",
+        "caption": "把染色單體臂展開，可見染色質由一條連續的雙鏈 DNA 分子纏繞在組蛋白上構成。核分裂時緊密捲縮成可見染色體；間期則解開呈絲狀染色質。",
+        "scale_label": "染色質（約 10 納米纖維）"
+      }
+    },
+    {
+      "level": 5,
+      "term_ids": ["dna", "gene", "gene_locus"],
+      "en": {
+        "title": "Level 5: DNA Double Helix & Gene at a Gene Locus",
+        "subtitle": "A gene is a specific DNA segment (illustrative 24-bp coding segment shown)",
+        "caption": "Zooming past the histone spools reveals the DNA double helix (A–T, C–G base pairs). A gene is a specific segment of this DNA at a fixed gene locus carrying the base sequence that codes for a polypeptide. Here we examine an illustrative 24-base-pair (8-codon) coding segment of the stem height gene (note: a real gene typically consists of hundreds to thousands of base pairs).",
+        "scale_label": "DNA Double Helix (~2 nm width)"
+      },
+      "zh": {
+        "title": "第 5 層：DNA 雙螺旋與特定基因座上的基因",
+        "subtitle": "基因是位於固定基因座的特定 DNA 片段（以 24 鹼基對編碼片段作示意）",
+        "caption": "進一步放大至 DNA 雙螺旋（A–T、C–G 鹼基配對）。基因是位於特定基因座上的一段特定 DNA，其鹼基序列為特定多肽編碼。此處檢視莖高基因中一段 24 個鹼基對（8 個密碼子）的示意編碼片段（註：真實基因一般長達數百至數千個鹼基對）。",
+        "scale_label": "DNA 雙螺旋（闊約 2 納米）"
+      }
+    },
+    {
+      "level": 6,
+      "term_ids": ["allele", "gene_locus", "gene", "genotype_phenotype"],
+      "en": {
+        "title": "Level 6: Alleles — 24-bp (8-Codon) Sequence Comparison & Phenotype",
+        "subtitle": "Comparing paternal Allele T vs maternal Allele t at the exact same gene locus",
+        "caption": "Comparing our 24-base-pair (8-codon) coding segment at the stem height gene locus on homologous chromosomes pinpoints a single base substitution at codon 5: Allele T (coding GCC → mRNA GCC → Ala) vs Allele t (coding ACC → mRNA ACC → Thr). This amino acid change alters enzyme folding and activity, linking genotype (TT, Tt, tt) directly to tall vs short stem phenotype.",
+        "scale_label": "Base Sequence (~0.34 nm per base pair)"
+      },
+      "zh": {
+        "title": "第 6 層：等位基因 — 24 鹼基對（8 密碼子）序列對比與表現型",
+        "subtitle": "比較父源等位基因 T 與母源等位基因 t 在同一基因座的序列及表現型影響",
+        "caption": "對比同源染色體上莖高基因座的 24 個鹼基對（8 個密碼子）編碼片段，可見第 5 個密碼子出現單一鹼基替換：等位基因 T（編碼鏈 GCC → mRNA GCC → Ala）對比等位基因 t（編碼鏈 ACC → mRNA ACC → Thr）。此氨基酸改變影響酶的立體摺疊及活性，將基因型（TT、Tt、tt）直接連繫至高莖或矮莖表現型。",
+        "scale_label": "鹼基序列（每鹼基對約 0.34 納米）"
+      }
+    }
+  ],
+  "replication_states": [
+    {
+      "id": "g1_before_s",
+      "order": 1,
+      "visual_mode": "chromatin_uncoiled",
+      "en": {
+        "label": "Interphase (Before DNA Replication)",
+        "phase_badge": "Interphase • Before S (G1)",
+        "headline": "6 unduplicated chromatin threads — 0 sister chromatids",
+        "explanation": "Before DNA replication in interphase, the 2n = 6 diploid cell contains 6 uncoiled, thin chromatin threads (3 homologous pairs: long, medium, and short). Each chromosome consists of 1 double-stranded DNA molecule and 1 centromere, with NO sister chromatids.",
+        "dse_trap_alert": "Do not draw X-shaped chromosomes here! Before DNA replication, chromosomes are unduplicated and exist as loose chromatin threads."
+      },
+      "zh": {
+        "label": "間期（DNA 複製前）",
+        "phase_badge": "間期 • 複製前 (G1)",
+        "headline": "6 條未複製染色質絲 — 0 條姊妹染色單體",
+        "explanation": "在間期 DNA 複製前，2n = 6 二倍體細胞內含有 6 條鬆散細長的染色質絲（3 對同源染色體：長型、中型及短型）。每條染色體僅含 1 條雙鏈 DNA 分子及 1 個著絲點，並沒有姊妹染色單體。",
+        "dse_trap_alert": "切勿於此階段畫出 X 形染色體！DNA 複製前染色體仍未複製，且呈鬆散的染色質絲狀。"
+      },
+      "counts": {
+        "centromeres": 6,
+        "chromosomes": 6,
+        "sister_chromatids": 0,
+        "dna_molecules": 6,
+        "relative_dna": "2C",
+        "ploidy_label": {
+          "en": "Diploid (2n = 6)",
+          "zh": "二倍體 (2n = 6)"
+        },
+        "is_duplicated": false,
+        "scope_note": {
+          "en": "Counts are for 1 diploid cell (3 homologous pairs).",
+          "zh": "數量以 1 個二倍體細胞計算（含 3 對同源染色體）。"
+        }
+      }
+    },
+    {
+      "id": "g2_after_s",
+      "order": 2,
+      "visual_mode": "chromatin_replicated",
+      "en": {
+        "label": "Interphase (After DNA Replication)",
+        "phase_badge": "Interphase • After S (G2)",
+        "headline": "DNA doubles (2C → 4C), but chromosome number STAYS 6!",
+        "explanation": "Each of the 6 chromatin threads has replicated into 2 identical sister chromatids still held together at 1 shared centromere. DNA molecules double from 6 to 12, yet because there are still only 6 centromeres, the chromosome count remains 6 (still 2n = 6). The chromatin remains uncoiled until prophase.",
+        "dse_trap_alert": "CLASSIC #1 HKDSE TRAP: DNA content doubles (2C → 4C), NOT chromosome number! The cell is still 2n = 6, NOT 12 chromosomes and NOT 4n."
+      },
+      "zh": {
+        "label": "間期（DNA 複製後）",
+        "phase_badge": "間期 • 複製後 (G2)",
+        "headline": "DNA 含量加倍（2C → 4C），但染色體數目維持 6 條！",
+        "explanation": "原有的 6 條染色質絲各自複製成 2 條相同的姊妹染色單體，並仍由同 1 個著絲點連接。雙鏈 DNA 分子數目由 6 增至 12，但因著絲點數目仍為 6 個，染色體數目維持 6 條（仍是 2n = 6）。此時染色質仍未高度捲縮。",
+        "dse_trap_alert": "文憑試頭號陷阱：複製後加倍的是 DNA 含量（2C → 4C），並非染色體數目！細胞內仍是 2n = 6 條染色體，既非 12 條，亦非 4n。"
+      },
+      "counts": {
+        "centromeres": 6,
+        "chromosomes": 6,
+        "sister_chromatids": 12,
+        "dna_molecules": 12,
+        "relative_dna": "4C",
+        "ploidy_label": {
+          "en": "Diploid (2n = 6)",
+          "zh": "二倍體 (2n = 6)"
+        },
+        "is_duplicated": true,
+        "scope_note": {
+          "en": "Counts are for 1 diploid cell (chromatin still uncoiled, not yet visible as discrete X-shapes under a light microscope).",
+          "zh": "數量以 1 個二倍體細胞計算（染色質仍呈鬆散絲狀，在光學顯微鏡下尚未呈現獨立 X 形）。"
+        }
+      }
+    },
+    {
+      "id": "mitosis_metaphase",
+      "order": 3,
+      "visual_mode": "condensed_duplicated",
+      "en": {
+        "label": "Mitosis — Metaphase",
+        "phase_badge": "Mitosis • Metaphase",
+        "headline": "6 condensed X-shaped chromosomes align singly at the equator",
+        "explanation": "Chromatin has coiled tightly into 6 short, thick, visible X-shaped duplicated chromosomes (12 sister chromatids attached in pairs at 6 centromeres). In mitosis, all 6 chromosomes line up singly along the equator of the cell with spindle fibres attached to each centromere.",
+        "dse_trap_alert": "Each X-shape is 1 duplicated chromosome (NOT a homologous pair and NOT 2 chromosomes). Notice that homologous chromosomes do NOT pair up in mitosis!"
+      },
+      "zh": {
+        "label": "有絲分裂 — 中期",
+        "phase_badge": "有絲分裂 • 中期",
+        "headline": "6 條捲縮的 X 形染色體單獨排列於細胞中央（赤道面）",
+        "explanation": "染色質已緊密捲縮成 6 條粗短、清晰可見的 X 形已複製染色體（共 12 條姊妹染色單體，成對連於 6 個著絲點）。於有絲分裂中期，全部 6 條染色體單獨排列於細胞中央的赤道面上，紡錘絲附著於各著絲點。",
+        "dse_trap_alert": "每個 X 形結構只是 1 條已複製染色體（絕非同源染色體對，亦非 2 條染色體）。留意有絲分裂中同源染色體不會配對！"
+      },
+      "counts": {
+        "centromeres": 6,
+        "chromosomes": 6,
+        "sister_chromatids": 12,
+        "dna_molecules": 12,
+        "relative_dna": "4C",
+        "ploidy_label": {
+          "en": "Diploid (2n = 6)",
+          "zh": "二倍體 (2n = 6)"
+        },
+        "is_duplicated": true,
+        "scope_note": {
+          "en": "Counts are for 1 dividing cell at metaphase (aligned singly along the equator).",
+          "zh": "數量以 1 個處於中期的分裂細胞計算（單獨排列於赤道面上）。"
+        }
+      }
+    },
+    {
+      "id": "mitosis_anaphase",
+      "order": 4,
+      "visual_mode": "anaphase_separated",
+      "en": {
+        "label": "Mitosis — Anaphase",
+        "phase_badge": "Mitosis • Anaphase",
+        "headline": "Centromeres split! 12 independent daughter chromosomes, 0 sister chromatids",
+        "explanation": "Each of the 6 centromeres splits into two, and spindle fibres shorten to pull the separated halves to opposite poles. The moment sister chromatids separate, they are immediately called daughter chromosomes (6 moving to each pole). Inside this single dividing cell, chromosome count temporarily doubles from 6 to 12 while DNA content stays 4C.",
+        "dse_trap_alert": "HKEAA FAVOURITE TRAP: Once separated in anaphase, NEVER call them 'sister chromatids' — sister chromatids drop to 0 and chromosome count temporarily doubles to 12 until cytokinesis!"
+      },
+      "zh": {
+        "label": "有絲分裂 — 後期",
+        "phase_badge": "有絲分裂 • 後期",
+        "headline": "著絲點分裂！細胞內暫有 12 條獨立子染色體，0 條姊妹染色單體",
+        "explanation": "6 個著絲點各自分裂成二，紡錘絲縮短並把分離的兩半拉向細胞兩極。姊妹染色單體一旦分離，便立即成為獨立的子染色體（每極各有 6 條）。在胞質分裂前，這個單一分裂細胞內的染色體數目暫時由 6 條加倍至 12 條，而 DNA 總量仍為 4C。",
+        "dse_trap_alert": "考評局至愛陷阱：後期一旦分離，切忌再稱為「姊妹染色單體」——此時姊妹染色單體數目為 0，細胞內染色體數目暫時加倍至 12 條，直至胞質分裂為止！"
+      },
+      "counts": {
+        "centromeres": 12,
+        "chromosomes": 12,
+        "sister_chromatids": 0,
+        "dna_molecules": 12,
+        "relative_dna": "4C",
+        "ploidy_label": {
+          "en": "Temporarily doubled in 1 cell (6 + 6 = 12 chromosomes)",
+          "zh": "單一細胞內暫時加倍（6 + 6 = 12 條染色體）"
+        },
+        "is_duplicated": false,
+        "scope_note": {
+          "en": "Counts are for 1 dividing cell before cytokinesis (6 daughter chromosomes move to each opposite pole).",
+          "zh": "數量以 1 個尚未進行胞質分裂的細胞計算（每極各有 6 條子染色體移向兩極）。"
+        }
+      }
+    },
+    {
+      "id": "after_cytokinesis",
+      "order": 5,
+      "visual_mode": "daughter_cells",
+      "en": {
+        "label": "After Cytokinesis (2 Daughter Cells)",
+        "phase_badge": "Post-Mitosis • 2 Daughter Cells",
+        "headline": "Each daughter cell returns to 6 unduplicated chromosomes (2n = 6, 2C)",
+        "explanation": "Cytoplasmic division (cytokinesis) completes, producing 2 genetically identical diploid daughter cells. In each daughter cell, nuclear membranes reform and the 6 unduplicated daughter chromosomes uncoil back into chromatin threads, restoring the exact original pre-replication interphase state (6 chromosomes, 6 DNA molecules, 2C).",
+        "dse_trap_alert": "Always check whether an exam question asks for the count 'in the dividing cell' (anaphase = 12) or 'in each daughter cell' (after cytokinesis = 6)."
+      },
+      "zh": {
+        "label": "胞質分裂後（2 個子細胞）",
+        "phase_badge": "分裂完成 • 2 個子細胞",
+        "headline": "每個子細胞回復 6 條未複製染色體（2n = 6，2C）",
+        "explanation": "胞質分裂完成，產生 2 個遺傳上完全相同的二倍體子細胞。每個子細胞內核膜重新形成，6 條未複製的子染色體解捲回復成鬆散的染色質絲，完全重現最初間期複製前的狀態（6 條染色體、6 條 DNA 分子、2C）。",
+        "dse_trap_alert": "審題務必分清題目問的是「分裂中的單一細胞」（後期 = 12 條）還是「每個子細胞」（胞質分裂後 = 6 條）。"
+      },
+      "counts": {
+        "centromeres": 6,
+        "chromosomes": 6,
+        "sister_chromatids": 0,
+        "dna_molecules": 6,
+        "relative_dna": "2C",
+        "ploidy_label": {
+          "en": "Diploid (2n = 6) per daughter cell",
+          "zh": "每個子細胞均為二倍體 (2n = 6)"
+        },
+        "is_duplicated": false,
+        "scope_note": {
+          "en": "Counts are per daughter cell (cytoplasm has divided into 2 genetically identical diploid cells).",
+          "zh": "數量以「每個子細胞」計算（細胞質已分裂成 2 個遺傳上相同的二倍體子細胞）。"
+        }
+      }
+    }
+  ],
+  "pair_comparison": {
+    "model_note": {
+      "en": "Showing Pair 1 (the long metacentric autosomal homologous pair with a central centromere, 1 of the 3 pairs in our 2n = 6 model cell) in its duplicated state (2 chromosomes, 2 centromeres, 4 chromatids total) with two reference gene loci on the upper and lower arms.",
+      "zh": "展示 2n = 6 模型細胞 3 對同源染色體中的第 1 對（著絲點位於中央的長型同源常染色體對）於已複製狀態下的結構（2 條染色體、2 個著絲點、合共 4 條染色單體），上臂與下臂各標示一個參考基因座。"
+    },
+    "loci": [
+      {
+        "id": "locus_1",
+        "position": "upper_arm",
+        "en": {
+          "label": "Locus 1 (Upper Arm)",
+          "trait": "Stem height",
+          "gene_name": "Stem height gene",
+          "dominant_allele": "T (tall stem)",
+          "recessive_allele": "t (short stem)"
+        },
+        "zh": {
+          "label": "基因座 1（上臂）",
+          "trait": "莖的高度",
+          "gene_name": "莖高基因",
+          "dominant_allele": "T（高莖）",
+          "recessive_allele": "t（矮莖）"
+        }
+      },
+      {
+        "id": "locus_2",
+        "position": "lower_arm",
+        "en": {
+          "label": "Locus 2 (Lower Arm)",
+          "trait": "Seed shape",
+          "gene_name": "Seed shape gene",
+          "dominant_allele": "R (round seed)",
+          "recessive_allele": "r (wrinkled seed)"
+        },
+        "zh": {
+          "label": "基因座 2（下臂）",
+          "trait": "種子形狀",
+          "gene_name": "種子形狀基因",
+          "dominant_allele": "R（圓形種子）",
+          "recessive_allele": "r（皺縮種子）"
+        }
+      }
+    ],
+    "presets": [
+      {
+        "id": "heterozygous_before_co",
+        "crossing_over": false,
+        "sister_chromatids_identical": true,
+        "genotype_summary": "Tt Rr",
+        "en": {
+          "label": "Heterozygous (T/t & R/r) — Before Crossing Over",
+          "badge": "Standard Reference (Tt Rr)",
+          "summary": "Paternal chromosome carries T and R on both of its sister chromatids; maternal chromosome carries t and r on both of its sister chromatids. Sister chromatids are 100% genetically identical, while homologous chromosomes carry different alleles at both loci.",
+          "sister_identity_status": "Sister chromatids: Genetically IDENTICAL (1A = 1B: T, R; 2A = 2B: t, r)",
+          "dse_note": "Notice the clean contrast: sister chromatids carry identical alleles (T and T), whereas non-sister chromatids of this heterozygous pair carry contrasting alleles (T and t)."
+        },
+        "zh": {
+          "label": "雜合子（T/t 及 R/r）— 互換前",
+          "badge": "標準參照（Tt Rr）",
+          "summary": "父源染色體的兩條姊妹染色單體均載有 T 和 R；母源染色體的兩條姊妹染色單體均載有 t 和 r。姊妹染色單體在遺傳上 100% 相同，而同源染色體在兩個基因座上載有不同等位基因。",
+          "sister_identity_status": "姊妹染色單體：遺傳上完全相同（1A = 1B：T、R；2A = 2B：t、r）",
+          "dse_note": "留意清晰對比：姊妹染色單體載有相同等位基因（T 與 T），而此雜合對的非姊妹染色單體則載有不同等位基因（T 與 t）。"
+        },
+        "counts": {
+          "chromosomes": 2,
+          "centromeres": 2,
+          "sister_chromatids": 4,
+          "dna_molecules": 4
+        },
+        "paternal_chromosome": {
+          "id": "chr_1p",
+          "origin": "paternal",
+          "centromere_id": "cen_1p",
+          "chromatids": [
+            {
+              "id": "p1",
+              "code": "1A",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "T", "origin_color": "paternal" },
+                { "locus_id": "locus_2", "allele": "R", "origin_color": "paternal" }
+              ]
+            },
+            {
+              "id": "p2",
+              "code": "1B",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "T", "origin_color": "paternal" },
+                { "locus_id": "locus_2", "allele": "R", "origin_color": "paternal" }
+              ]
+            }
+          ]
+        },
+        "maternal_chromosome": {
+          "id": "chr_1m",
+          "origin": "maternal",
+          "centromere_id": "cen_1m",
+          "chromatids": [
+            {
+              "id": "m1",
+              "code": "2A",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "t", "origin_color": "maternal" },
+                { "locus_id": "locus_2", "allele": "r", "origin_color": "maternal" }
+              ]
+            },
+            {
+              "id": "m2",
+              "code": "2B",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "t", "origin_color": "maternal" },
+                { "locus_id": "locus_2", "allele": "r", "origin_color": "maternal" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "homozygous_dominant",
+        "crossing_over": false,
+        "sister_chromatids_identical": true,
+        "genotype_summary": "TT RR",
+        "en": {
+          "label": "Homozygous Dominant (T/T & R/R)",
+          "badge": "Homozygous Check (TT RR)",
+          "summary": "Both the paternal chromosome and the maternal chromosome carry dominant alleles T and R at both loci. Even though all four chromatids carry T and R here, the paternal and maternal chromosomes are STILL a homologous pair (2 separate chromosomes, one from each parent).",
+          "sister_identity_status": "Sister chromatids: Genetically IDENTICAL (1A = 1B: T, R; 2A = 2B: T, R)",
+          "dse_note": "Important nuance: Homologous chromosomes may carry the SAME alleles (homozygous) OR different alleles (heterozygous). Having identical alleles at these two loci does NOT make them sister chromatids!"
+        },
+        "zh": {
+          "label": "顯性純合子（T/T 及 R/R）",
+          "badge": "純合子檢視（TT RR）",
+          "summary": "父源染色體及母源染色體在兩個基因座上均載有顯性等位基因 T 和 R。即使四條染色單體在此均載有 T 和 R，父源與母源染色體依然是一對同源染色體（來自父母雙方的 2 條獨立染色體）。",
+          "sister_identity_status": "姊妹染色單體：遺傳上完全相同（1A = 1B：T、R；2A = 2B：T、R）",
+          "dse_note": "重要概念：同源染色體可載有相同的等位基因（純合）或不同的等位基因（雜合）。在這兩個基因座載有相同等位基因，並不會令它們變成姊妹染色單體！"
+        },
+        "counts": {
+          "chromosomes": 2,
+          "centromeres": 2,
+          "sister_chromatids": 4,
+          "dna_molecules": 4
+        },
+        "paternal_chromosome": {
+          "id": "chr_1p",
+          "origin": "paternal",
+          "centromere_id": "cen_1p",
+          "chromatids": [
+            {
+              "id": "p1",
+              "code": "1A",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "T", "origin_color": "paternal" },
+                { "locus_id": "locus_2", "allele": "R", "origin_color": "paternal" }
+              ]
+            },
+            {
+              "id": "p2",
+              "code": "1B",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "T", "origin_color": "paternal" },
+                { "locus_id": "locus_2", "allele": "R", "origin_color": "paternal" }
+              ]
+            }
+          ]
+        },
+        "maternal_chromosome": {
+          "id": "chr_1m",
+          "origin": "maternal",
+          "centromere_id": "cen_1m",
+          "chromatids": [
+            {
+              "id": "m1",
+              "code": "2A",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "T", "origin_color": "maternal" },
+                { "locus_id": "locus_2", "allele": "R", "origin_color": "maternal" }
+              ]
+            },
+            {
+              "id": "m2",
+              "code": "2B",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "T", "origin_color": "maternal" },
+                { "locus_id": "locus_2", "allele": "R", "origin_color": "maternal" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "after_crossing_over",
+        "crossing_over": true,
+        "sister_chromatids_identical": false,
+        "genotype_summary": "Tt Rr (Recombinant)",
+        "crossover_detail": {
+          "chromatids_involved": ["p2", "m1"],
+          "exchanged_locus": "locus_2",
+          "stage_en": "Prophase I of Meiosis",
+          "stage_zh": "減數分裂前期 I"
+        },
+        "en": {
+          "label": "After Crossing Over (Meiosis Prophase I)",
+          "badge": "5** Exception: Non-Identical Sisters!",
+          "summary": "During Prophase I of meiosis, one crossover exchanged the lower-arm segments (Locus 2: R ↔ r) between inner non-sister chromatids 1B and 2A. Now the paternal chromosome's sister chromatids carry (T, R) and (T, r), while the maternal chromosome's sister chromatids carry (t, R) and (t, r).",
+          "sister_identity_status": "Sister chromatids: NO LONGER 100% genetically identical! (1A: T, R vs 1B: T, r; 2A: t, R vs 2B: t, r)",
+          "dse_note": "5** INSIGHT: 1A and 1B are STILL sister chromatids because they remain joined at the same centromere — yet crossing over between non-sister chromatids (1B & 2A) has produced new allele combinations, creating genetic variation!"
+        },
+        "zh": {
+          "label": "互換後（減數分裂前期 I）",
+          "badge": "5** 進階例外：姊妹不再完全相同！",
+          "summary": "於減數分裂前期 I，內側兩條非姊妹染色單體（1B 與 2A）之間發生一次互換，交換了下臂基因座 2 的片段（R ↔ r）。結果父源染色體的兩條姊妹染色單體分別為（T、R）和（T、r），母源染色體的兩條則為（t、R）和（t、r）。",
+          "sister_identity_status": "姊妹染色單體：不再 100% 遺傳相同！（1A：T、R 對 1B：T、r；2A：t、R 對 2B：t、r）",
+          "dse_note": "5** 關鍵洞見：1A 與 1B 因仍連於同一個著絲點，依然屬於姊妹染色單體；但由於非姊妹染色單體（1B 與 2A）之間發生互換，產生了新的等位基因組合，從而增加遺傳變異！"
+        },
+        "counts": {
+          "chromosomes": 2,
+          "centromeres": 2,
+          "sister_chromatids": 4,
+          "dna_molecules": 4
+        },
+        "paternal_chromosome": {
+          "id": "chr_1p",
+          "origin": "paternal",
+          "centromere_id": "cen_1p",
+          "chromatids": [
+            {
+              "id": "p1",
+              "code": "1A",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "T", "origin_color": "paternal" },
+                { "locus_id": "locus_2", "allele": "R", "origin_color": "paternal" }
+              ]
+            },
+            {
+              "id": "p2",
+              "code": "1B",
+              "is_recombinant": true,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "T", "origin_color": "paternal" },
+                { "locus_id": "locus_2", "allele": "r", "origin_color": "maternal" }
+              ]
+            }
+          ]
+        },
+        "maternal_chromosome": {
+          "id": "chr_1m",
+          "origin": "maternal",
+          "centromere_id": "cen_1m",
+          "chromatids": [
+            {
+              "id": "m1",
+              "code": "2A",
+              "is_recombinant": true,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "t", "origin_color": "maternal" },
+                { "locus_id": "locus_2", "allele": "R", "origin_color": "paternal" }
+              ]
+            },
+            {
+              "id": "m2",
+              "code": "2B",
+              "is_recombinant": false,
+              "segments": [
+                { "locus_id": "locus_1", "allele": "t", "origin_color": "maternal" },
+                { "locus_id": "locus_2", "allele": "r", "origin_color": "maternal" }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "highlight_modes": [
+      {
+        "id": "homologous_pair",
+        "target_elements": ["chr_1p", "chr_1m"],
+        "en": {
+          "label": "Homologous Pair",
+          "callout_title": "Homologous Chromosomes (2 Chromosomes, 2 Centromeres)",
+          "callout_body": "Both chromosomes together form ONE homologous pair: one paternal (left) and one maternal (right). They match in length, shape, centromere position, and the sequence of gene loci along their arms.",
+          "dse_exam_sentence": "Homologous chromosomes are a pair of chromosomes (one paternal and one maternal) of the same length, shape and centromere position that carry genes controlling the same characteristics at the same gene loci."
+        },
+        "zh": {
+          "label": "同源染色體對",
+          "callout_title": "同源染色體（2 條染色體、2 個著絲點）",
+          "callout_body": "左右兩條染色體合組「一對」同源染色體：左為父源、右為母源。它們的長度、形狀、著絲點位置以及臂上的基因座次序完全對應相同。",
+          "dse_exam_sentence": "同源染色體是一對分別來自父本及母本的染色體，其長度、形狀及著絲點位置相同，並在相同的基因座上載有控制相同特徵的基因。"
+        }
+      },
+      {
+        "id": "sister_chromatids",
+        "target_elements": ["p1", "p2"],
+        "en": {
+          "label": "Sister Chromatids",
+          "callout_title": "Sister Chromatids (1A & 1B on the SAME Chromosome)",
+          "callout_body": "Chromatids 1A and 1B are sister chromatids produced by DNA replication and joined at the SAME centromere. Right after replication they are genetically identical — switch to the 'After Crossing Over' preset to see the meiosis exception!",
+          "dse_exam_sentence": "Sister chromatids are the two copies of a single duplicated chromosome formed by DNA replication and joined together at the same centromere; they are genetically identical unless crossing over or mutation occurs."
+        },
+        "zh": {
+          "label": "姊妹染色單體",
+          "callout_title": "姊妹染色單體（同一染色體上的 1A 與 1B）",
+          "callout_body": "染色單體 1A 與 1B 由 DNA 複製產生，並連接於同一個著絲點。複製後兩者在遺傳上完全相同——試切換至「互換後」預設，觀察減數分裂中的例外情況！",
+          "dse_exam_sentence": "姊妹染色單體是單條已複製染色體經 DNA 複製產生、並由同一著絲點連接的兩條副本；除發生互換或突變外，兩者在遺傳上完全相同。"
+        }
+      },
+      {
+        "id": "non_sister_chromatids",
+        "target_elements": ["p2", "m1"],
+        "en": {
+          "label": "Non-Sister Chromatids",
+          "callout_title": "Non-Sister Chromatids (1B from Paternal & 2A from Maternal)",
+          "callout_body": "Chromatid 1B (paternal) and Chromatid 2A (maternal) belong to two DIFFERENT chromosomes of the homologous pair (two different centromeres). Crossing over in Meiosis Prophase I happens ONLY between non-sister chromatids!",
+          "dse_exam_sentence": "Crossing over takes place between non-sister chromatids of homologous chromosomes during Prophase I of meiosis, exchanging corresponding segments of DNA to form new combinations of alleles."
+        },
+        "zh": {
+          "label": "非姊妹染色單體",
+          "callout_title": "非姊妹染色單體（父源的 1B 與母源的 2A）",
+          "callout_body": "染色單體 1B（父源）與染色單體 2A（母源）分屬同源染色體對中的兩條不同染色體（各有獨立著絲點）。減數分裂前期 I 的互換只會發生在非姊妹染色單體之間！",
+          "dse_exam_sentence": "互換在減數分裂前期 I 發生於同源染色體的非姊妹染色單體之間，交換對應的 DNA 片段，從而產生新的等位基因組合。"
+        }
+      },
+      {
+        "id": "gene_locus",
+        "target_elements": ["locus_1_band", "locus_2_band"],
+        "en": {
+          "label": "Gene Locus",
+          "callout_title": "Gene Loci (Fixed Positions Across Homologous Chromosomes)",
+          "callout_body": "The horizontal bands mark the exact same physical address on both homologous chromosomes: Locus 1 (upper arm) always holds the stem height gene, and Locus 2 (lower arm) always holds the seed shape gene.",
+          "dse_exam_sentence": "A gene locus is the specific fixed position of a gene on a chromosome; homologous chromosomes carry genes for the same characteristics at the same gene loci."
+        },
+        "zh": {
+          "label": "基因座",
+          "callout_title": "基因座（同源染色體上對應的固定位置）",
+          "callout_body": "橫向標記帶顯示兩條同源染色體上完全對應的固定位置：上臂基因座 1 固定為莖高基因的位置，下臂基因座 2 則固定為種子形狀基因的位置。",
+          "dse_exam_sentence": "基因座是基因在染色體上的特定固定位置；同源染色體在相同的基因座上載有控制相同特徵的基因。"
+        }
+      },
+      {
+        "id": "alleles",
+        "target_elements": ["allele_badges"],
+        "en": {
+          "label": "Alleles",
+          "callout_title": "Alleles (Alternative Forms of the Same Gene at the Same Locus)",
+          "callout_body": "Compare T vs t at Locus 1 (or R vs r at Locus 2): they are alternative forms of the SAME gene occupying the SAME locus on homologous chromosomes. Whether T/t (heterozygous) or T/T (homozygous), they sit at matching loci.",
+          "dse_exam_sentence": "Alleles are alternative forms of the same gene located at the same gene locus on a pair of homologous chromosomes."
+        },
+        "zh": {
+          "label": "等位基因",
+          "callout_title": "等位基因（同一基因座上同一基因的不同形式）",
+          "callout_body": "對比基因座 1 上的 T 與 t（或基因座 2 上的 R 與 r）：它們是位於同源染色體同一基因座上「同一基因」的不同形式。不論雜合（T/t）或純合（T/T），均位於對應的基因座上。",
+          "dse_exam_sentence": "等位基因是位於一對同源染色體上同一基因座、屬同一基因的不同形式。"
+        }
+      },
+      {
+        "id": "centromere",
+        "target_elements": ["cen_1p", "cen_1m"],
+        "en": {
+          "label": "Centromere",
+          "callout_title": "Centromeres (Count These = 2 Chromosomes!)",
+          "callout_body": "There are 2 centromeres shown here — one joining sister chromatids 1A & 1B, and one joining 2A & 2B. That proves this diagram shows exactly 2 chromosomes (1 homologous pair), even though there are 4 chromatids.",
+          "dse_exam_sentence": "The centromere holds two sister chromatids together in a duplicated chromosome and serves as the attachment site for spindle fibres; chromosome number equals the number of centromeres."
+        },
+        "zh": {
+          "label": "著絲點",
+          "callout_title": "著絲點（點算數目 = 2 條染色體！）",
+          "callout_body": "圖中共有 2 個著絲點——一個連接姊妹染色單體 1A 與 1B，另一個連接 2A 與 2B。這證明圖中共有 2 條染色體（1 對同源染色體），縱然合共有 4 條染色單體。",
+          "dse_exam_sentence": "著絲點把已複製染色體的兩條姊妹染色單體連接在一起，並作為紡錘絲的附著點；染色體數目相等於著絲點數目。"
+        }
+      }
+    ]
+  },
+  "cell_differentiation_lab": {
+    "origin_note": {
+      "en": "All nucleated body cells of the same individual originate from a single diploid zygote (2n; 2n = 46 in humans) through repeated mitotic cell divisions. Because mitosis distributes identical copies of every chromosome to daughter cells, every nucleated body cell carries the exact same set of chromosomes and genes. (Exception: mature mammalian red blood cells lose their nuclei to pack more haemoglobin, so our three organ examples below all use nucleated body cells.)",
+      "zh": "同一個體內所有具細胞核的體細胞，均由同一個二倍體受精卵（2n；人類為 2n = 46）經連串有絲細胞分裂衍生而成。由於有絲分裂會把每條染色體的相同副本準確分配至各子細胞，所有具細胞核體細胞皆載有完全相同的染色體及基因組合。（例外情況：成熟哺乳動物紅血球在發育過程中失去細胞核以容納更多血紅蛋白，故以下三個器官例子均選用具細胞核的體細胞。）"
+    },
+    "hkeaa_sentence": {
+      "en": "All nucleated body cells of the same individual originate from the same zygote by mitotic cell division and therefore contain the exact same set of genes. However, during cell differentiation, different subsets of genes are expressed (switched on) while other genes are switched off, leading to the synthesis of different proteins and hence different cell structures and functions.",
+      "zh": "同一個體內所有具細胞核的體細胞均由同一個受精卵經有絲細胞分裂衍生而成，因此含有完全相同的基因組合。然而在細胞分化過程中，不同細胞只會選擇性表現（開啟）不同組合的基因並關閉其餘基因，從而合成不同的蛋白質，導致細胞具有不同的結構與功能。"
+    },
+    "genes": [
+      {
+        "id": "respiration_gene",
+        "is_housekeeping": true,
+        "en": {
+          "name": "Cellular respiration enzyme gene",
+          "short_label": "Respiration enzymes",
+          "product": "Enzymes catalysing cellular respiration",
+          "role": "Housekeeping gene required in ALL living cells to release energy (ATP) from glucose for sustaining vital cellular activities."
+        },
+        "zh": {
+          "name": "呼吸作用酶基因",
+          "short_label": "呼吸作用酶",
+          "product": "催化細胞呼吸作用的酶",
+          "role": "基本維持基因，於所有活細胞中均須開啟，以分解葡萄糖釋放能量（ATP）維持基本生命活動。"
+        }
+      },
+      {
+        "id": "insulin_gene",
+        "is_housekeeping": false,
+        "en": {
+          "name": "Insulin gene",
+          "short_label": "Insulin",
+          "product": "Insulin (protein hormone)",
+          "role": "Switched ON only in pancreatic islet cells to produce insulin for regulating blood glucose level; present in the DNA of salivary gland and skeletal muscle cells but switched OFF there."
+        },
+        "zh": {
+          "name": "胰島素基因",
+          "short_label": "胰島素",
+          "product": "胰島素（蛋白質激素）",
+          "role": "僅於胰島細胞中開啟，以合成調節血糖水平的胰島素；該基因同樣存在於唾液腺細胞及骨骼肌細胞的 DNA 中，但處於關閉狀態。"
+        }
+      },
+      {
+        "id": "amylase_gene",
+        "is_housekeeping": false,
+        "en": {
+          "name": "Salivary amylase gene",
+          "short_label": "Salivary amylase",
+          "product": "Salivary amylase (digestive enzyme)",
+          "role": "Switched ON only in salivary gland cells to synthesise salivary amylase for digesting starch into maltose; present in pancreatic islet and skeletal muscle cells but switched OFF there."
+        },
+        "zh": {
+          "name": "唾液澱粉酶基因",
+          "short_label": "唾液澱粉酶",
+          "product": "唾液澱粉酶（消化酶）",
+          "role": "僅於唾液腺細胞中開啟，以合成將澱粉分解為麥芽糖的唾液澱粉酶；該基因同樣存在於胰島細胞及骨骼肌細胞中，但處於關閉狀態。"
+        }
+      },
+      {
+        "id": "myosin_gene",
+        "is_housekeeping": false,
+        "en": {
+          "name": "Contractile protein (myosin) gene",
+          "short_label": "Myosin",
+          "product": "Myosin (contractile protein)",
+          "role": "Among these three organ cell types, switched ON only in skeletal muscle cells to build contractile protein filaments for muscle contraction; present in pancreatic islet and salivary gland cells but switched OFF there."
+        },
+        "zh": {
+          "name": "肌球蛋白（收縮蛋白）基因",
+          "short_label": "肌球蛋白",
+          "product": "肌球蛋白（收縮蛋白）",
+          "role": "在這三種器官細胞中僅於骨骼肌細胞開啟，以構建負責肌肉收縮的收縮蛋白絲；該基因同樣存在於胰島細胞及唾液腺細胞中，但處於關閉狀態。"
+        }
+      }
+    ],
+    "organs": [
+      {
+        "id": "pancreatic_islet",
+        "on_genes": ["respiration_gene", "insulin_gene"],
+        "off_genes": ["amylase_gene", "myosin_gene"],
+        "en": {
+          "name": "Pancreatic islet cell",
+          "organ": "Pancreas (islets of Langerhans)",
+          "protein_produced": "Cellular respiration enzymes + Insulin (protein hormone)",
+          "structure_feature": "Nucleated endocrine secretory cell rich in rough endoplasmic reticulum, ribosomes, and secretory vesicles that release insulin directly into surrounding blood capillaries.",
+          "function": "Secretes insulin into the bloodstream to promote glucose uptake by body cells and conversion of excess glucose into glycogen in the liver and skeletal muscles, lowering blood glucose level.",
+          "why_different": "Contains all 4 genes (including the salivary amylase and myosin genes), yet only the cellular respiration enzyme gene and insulin gene are expressed (switched ON), whereas the salivary amylase and myosin genes are switched OFF."
+        },
+        "zh": {
+          "name": "胰島細胞",
+          "organ": "胰臟（胰島）",
+          "protein_produced": "呼吸作用酶＋胰島素（蛋白質激素）",
+          "structure_feature": "具細胞核的內分泌細胞，含有豐富的粗糙內質網、核糖體及分泌囊泡，負責合成胰島素並直接分泌至鄰近微血管。",
+          "function": "把胰島素分泌入血液，促進體細胞攝取葡萄糖，並促使肝臟及骨骼肌將過量葡萄糖轉化為糖原，從而降低血糖水平。",
+          "why_different": "其細胞核內同樣齊備全部 4 個基因（包括唾液澱粉酶基因及肌球蛋白基因），但只選擇性表現（開啟）呼吸作用酶基因及胰島素基因，而唾液澱粉酶基因與肌球蛋白基因則處於關閉狀態。"
+        }
+      },
+      {
+        "id": "salivary_gland",
+        "on_genes": ["respiration_gene", "amylase_gene"],
+        "off_genes": ["insulin_gene", "myosin_gene"],
+        "en": {
+          "name": "Salivary gland cell",
+          "organ": "Salivary gland",
+          "protein_produced": "Cellular respiration enzymes + Salivary amylase (digestive enzyme)",
+          "structure_feature": "Nucleated secretory cell packed with rough endoplasmic reticulum, ribosomes, and secretory vesicles that discharge saliva containing salivary amylase into salivary ducts leading to the mouth cavity.",
+          "function": "Synthesises and secretes salivary amylase in saliva to catalyse the breakdown of starch into maltose in the mouth cavity.",
+          "why_different": "Carries the exact same DNA and full set of genes as pancreatic islet and skeletal muscle cells (it still possesses the insulin and myosin genes), but expresses the cellular respiration enzyme gene and salivary amylase gene while keeping the insulin and myosin genes switched OFF."
+        },
+        "zh": {
+          "name": "唾液腺細胞",
+          "organ": "唾液腺",
+          "protein_produced": "呼吸作用酶＋唾液澱粉酶（消化酶）",
+          "structure_feature": "具細胞核的腺體分泌細胞，含大量粗糙內質網、核糖體及分泌囊泡，將含唾液澱粉酶的唾液經導管分泌至口腔。",
+          "function": "合成並隨唾液分泌唾液澱粉酶，於口腔內催化澱粉分解為麥芽糖。",
+          "why_different": "與胰島細胞及骨骼肌細胞擁有完全相同的 DNA 及整套基因（同樣載有胰島素基因和肌球蛋白基因），但只開啟呼吸作用酶基因及唾液澱粉酶基因，並關閉胰島素基因與肌球蛋白基因。"
+        }
+      },
+      {
+        "id": "skeletal_muscle",
+        "on_genes": ["respiration_gene", "myosin_gene"],
+        "off_genes": ["insulin_gene", "amylase_gene"],
+        "en": {
+          "name": "Skeletal muscle cell",
+          "organ": "Skeletal muscle",
+          "protein_produced": "Cellular respiration enzymes + Myosin (contractile protein)",
+          "structure_feature": "Elongated, cylindrical, multinucleated muscle fibre packed with densely arranged contractile protein filaments (myosin) and abundant mitochondria to supply ATP via aerobic respiration.",
+          "function": "Contracts to exert a pulling force on bones via tendons, enabling body movement and maintaining posture.",
+          "why_different": "Contains the exact same complete set of genes (including the insulin and salivary amylase genes, both switched OFF), yet switches ON the cellular respiration enzyme gene and myosin gene to assemble contractile filaments rather than secreting hormones or digestive enzymes."
+        },
+        "zh": {
+          "name": "骨骼肌細胞",
+          "organ": "骨骼肌",
+          "protein_produced": "呼吸作用酶＋肌球蛋白（收縮蛋白）",
+          "structure_feature": "呈細長圓柱形、含多個細胞核的肌纖維，內部緊密排列著收縮蛋白絲（肌球蛋白），並含有大量線粒體以透過需氧呼吸提供充足 ATP。",
+          "function": "收縮並透過肌腱對骨骼施加拉力，產生身體動作及維持身體姿勢。",
+          "why_different": "同樣載有整套完全相同的基因（包括處於關閉狀態的胰島素基因和唾液澱粉酶基因），但選擇性開啟呼吸作用酶基因及肌球蛋白基因，專責構建收縮蛋白絲而非分泌激素或消化酶。"
+        }
+      }
+    ]
+  },
+  "allele_phenotype_lab": {
+    "gene_context": {
+      "locus_id": "locus_1",
+      "total_base_pairs": 24,
+      "total_codons": 8,
+      "variant_codon_index": 5,
+      "variant_base_position": 13,
+      "en": {
+        "gene_name": "Stem height gene (Locus 1 on Pair 1)",
+        "enzyme_name": "Growth-promoting enzyme (for stem elongation)",
+        "mutation_summary": "Single base substitution at base pair 13 (Codon 5): G → A on coding strand (C → T on template strand), changing mRNA codon GCC → ACC and amino acid Ala → Thr."
+      },
+      "zh": {
+        "gene_name": "莖高基因（第 1 對染色體基因座 1）",
+        "enzyme_name": "促進莖部伸長的生長酶",
+        "mutation_summary": "第 13 個鹼基對（第 5 個密碼子）出現單一鹼基替換：編碼鏈由 G 變為 A（模板鏈由 C 變為 T），使 mRNA 密碼子由 GCC 變為 ACC，對應氨基酸由 Ala（丙氨酸）變為 Thr（蘇氨酸）。"
+      }
+    },
+    "sequence_note": {
+      "en": "To make every base pair, mRNA codon, and amino acid clearly readable, we display an illustrative 24-base-pair (8-codon) coding segment of the stem height gene. In reality, a complete gene is typically hundreds to thousands of base pairs long.",
+      "zh": "為讓每一個鹼基對、mRNA 密碼子及氨基酸清晰可讀，此處展示莖高基因中一段具 24 個鹼基對（8 個密碼子）的示意編碼片段。實際上，一個完整的基因通常長達數百至數千個鹼基對。"
+    },
+    "allele_summaries": {
+      "T": {
+        "coding_5_to_3": "ATGGCTTTCGAGGCCCTGGGAAAG",
+        "template_3_to_5": "TACCGAAAGCTCCGGGACCCTTTC",
+        "mrna_5_to_3": "AUGGCUUUCGAGGCCCUGGGAAAG",
+        "polypeptide": ["Met", "Ala", "Phe", "Glu", "Ala", "Leu", "Gly", "Lys"],
+        "en": {
+          "label": "Dominant Allele T",
+          "enzyme_outcome": "Folds into the normal specific 3D conformation with a functional active site → active growth-promoting enzyme."
+        },
+        "zh": {
+          "label": "顯性等位基因 T",
+          "enzyme_outcome": "摺疊成正常的特定三維形狀並具備功能性活性部位 → 具活性的促進生長酶。"
+        }
+      },
+      "t": {
+        "coding_5_to_3": "ATGGCTTTCGAGACCCTGGGAAAG",
+        "template_3_to_5": "TACCGAAAGCTCTGGGACCCTTTC",
+        "mrna_5_to_3": "AUGGCUUUCGAGACCCUGGGAAAG",
+        "polypeptide": ["Met", "Ala", "Phe", "Glu", "Thr", "Leu", "Gly", "Lys"],
+        "en": {
+          "label": "Recessive Allele t",
+          "enzyme_outcome": "Single amino acid change (Ala → Thr at position 5) alters polypeptide folding and active site shape → non-functional enzyme."
+        },
+        "zh": {
+          "label": "隱性等位基因 t",
+          "enzyme_outcome": "第 5 位單一氨基酸改變（Ala → Thr）改變多肽的立體摺疊及活性部位形狀 → 無功能酶。"
+        }
+      }
+    },
+    "codons": [
+      {
+        "index": 1,
+        "bp_range": "1–3",
+        "is_variant": false,
+        "coding": "ATG",
+        "template": "TAC",
+        "mrna": "AUG",
+        "aa": "Met",
+        "aa_full_en": "Methionine",
+        "aa_full_zh": "甲硫氨酸",
+        "allele_T": { "coding": "ATG", "template": "TAC", "mrna": "AUG", "aa": "Met" },
+        "allele_t": { "coding": "ATG", "template": "TAC", "mrna": "AUG", "aa": "Met" }
+      },
+      {
+        "index": 2,
+        "bp_range": "4–6",
+        "is_variant": false,
+        "coding": "GCT",
+        "template": "CGA",
+        "mrna": "GCU",
+        "aa": "Ala",
+        "aa_full_en": "Alanine",
+        "aa_full_zh": "丙氨酸",
+        "allele_T": { "coding": "GCT", "template": "CGA", "mrna": "GCU", "aa": "Ala" },
+        "allele_t": { "coding": "GCT", "template": "CGA", "mrna": "GCU", "aa": "Ala" }
+      },
+      {
+        "index": 3,
+        "bp_range": "7–9",
+        "is_variant": false,
+        "coding": "TTC",
+        "template": "AAG",
+        "mrna": "UUC",
+        "aa": "Phe",
+        "aa_full_en": "Phenylalanine",
+        "aa_full_zh": "苯丙氨酸",
+        "allele_T": { "coding": "TTC", "template": "AAG", "mrna": "UUC", "aa": "Phe" },
+        "allele_t": { "coding": "TTC", "template": "AAG", "mrna": "UUC", "aa": "Phe" }
+      },
+      {
+        "index": 4,
+        "bp_range": "10–12",
+        "is_variant": false,
+        "coding": "GAG",
+        "template": "CTC",
+        "mrna": "GAG",
+        "aa": "Glu",
+        "aa_full_en": "Glutamic acid",
+        "aa_full_zh": "谷氨酸",
+        "allele_T": { "coding": "GAG", "template": "CTC", "mrna": "GAG", "aa": "Glu" },
+        "allele_t": { "coding": "GAG", "template": "CTC", "mrna": "GAG", "aa": "Glu" }
+      },
+      {
+        "index": 5,
+        "bp_range": "13–15",
+        "is_variant": true,
+        "variant_base_in_codon": 1,
+        "allele_T": {
+          "coding": "GCC",
+          "template": "CGG",
+          "mrna": "GCC",
+          "aa": "Ala",
+          "aa_full_en": "Alanine",
+          "aa_full_zh": "丙氨酸"
+        },
+        "allele_t": {
+          "coding": "ACC",
+          "template": "TGG",
+          "mrna": "ACC",
+          "aa": "Thr",
+          "aa_full_en": "Threonine",
+          "aa_full_zh": "蘇氨酸"
+        },
+        "en": {
+          "site_label": "Variation Site (Codon 5, bp 13–15)",
+          "note": "Base pair 13 differs between alleles: G–C in Allele T vs A–T in Allele t, switching mRNA codon GCC (Ala) to ACC (Thr)."
+        },
+        "zh": {
+          "site_label": "變異位點（第 5 個密碼子，第 13–15 鹼基對）",
+          "note": "第 13 個鹼基對在兩個等位基因之間有異：等位基因 T 為 G–C，等位基因 t 為 A–T，令 mRNA 密碼子由 GCC（丙氨酸 Ala）變為 ACC（蘇氨酸 Thr）。"
+        }
+      },
+      {
+        "index": 6,
+        "bp_range": "16–18",
+        "is_variant": false,
+        "coding": "CTG",
+        "template": "GAC",
+        "mrna": "CUG",
+        "aa": "Leu",
+        "aa_full_en": "Leucine",
+        "aa_full_zh": "亮氨酸",
+        "allele_T": { "coding": "CTG", "template": "GAC", "mrna": "CUG", "aa": "Leu" },
+        "allele_t": { "coding": "CTG", "template": "GAC", "mrna": "CUG", "aa": "Leu" }
+      },
+      {
+        "index": 7,
+        "bp_range": "19–21",
+        "is_variant": false,
+        "coding": "GGA",
+        "template": "CCT",
+        "mrna": "GGA",
+        "aa": "Gly",
+        "aa_full_en": "Glycine",
+        "aa_full_zh": "甘氨酸",
+        "allele_T": { "coding": "GGA", "template": "CCT", "mrna": "GGA", "aa": "Gly" },
+        "allele_t": { "coding": "GGA", "template": "CCT", "mrna": "GGA", "aa": "Gly" }
+      },
+      {
+        "index": 8,
+        "bp_range": "22–24",
+        "is_variant": false,
+        "coding": "AAG",
+        "template": "TTC",
+        "mrna": "AAG",
+        "aa": "Lys",
+        "aa_full_en": "Lysine",
+        "aa_full_zh": "賴氨酸",
+        "allele_T": { "coding": "AAG", "template": "TTC", "mrna": "AAG", "aa": "Lys" },
+        "allele_t": { "coding": "AAG", "template": "TTC", "mrna": "AAG", "aa": "Lys" }
+      }
+    ],
+    "steps": [
+      {
+        "id": "dna_allele",
+        "order": 1,
+        "en": {
+          "title": "Step 1: DNA Base Sequence of Alleles T vs t",
+          "location": "Nucleus (Chromosome Pair 1, Locus 1)",
+          "summary": "Alleles T and t occupy the exact same gene locus on homologous chromosomes and share identical bases across 23 of the 24 base pairs, differing by just one base pair at position 13 (codon 5: coding GCC / template CGG in T vs coding ACC / template TGG in t).",
+          "hkeaa_keywords": ["specific DNA base sequence", "alternative forms of the same gene", "same gene locus"]
+        },
+        "zh": {
+          "title": "步驟 1：等位基因 T 與 t 的 DNA 鹼基序列",
+          "location": "細胞核（第 1 對同源染色體，基因座 1）",
+          "summary": "等位基因 T 與 t 位於同源染色體上完全相同的基因座，在 24 個鹼基對中有 23 對完全相同，僅在第 13 位（第 5 個密碼子）出現單一鹼基對差異（T 為編碼鏈 GCC／模板鏈 CGG；t 為編碼鏈 ACC／模板鏈 TGG）。",
+          "hkeaa_keywords": ["特定 DNA 鹼基序列", "同一基因的不同形式", "同一基因座"]
+        }
+      },
+      {
+        "id": "transcription",
+        "order": 2,
+        "en": {
+          "title": "Step 2: Transcription (DNA Template → mRNA)",
+          "location": "Nucleus",
+          "summary": "The DNA double helix unwinds locally and the template strand directs the synthesis of a complementary single-stranded mRNA molecule (with U pairing with A). At codon 5, template CGG (Allele T) is transcribed into mRNA codon GCC, whereas template TGG (Allele t) is transcribed into mRNA codon ACC.",
+          "hkeaa_keywords": ["transcription", "template strand", "complementary base pairing", "mRNA codon sequence"]
+        },
+        "zh": {
+          "title": "步驟 2：轉錄（DNA 模板鏈 → mRNA）",
+          "location": "細胞核",
+          "summary": "DNA 雙螺旋局部解開，以模板鏈為範本按互補鹼基配對原則（A 與 U 配對）合成單鏈信使核糖核酸（mRNA）。於第 5 個密碼子，等位基因 T 的模板鏈 CGG 轉錄出 mRNA 密碼子 GCC，而等位基因 t 的模板鏈 TGG 則轉錄出 ACC。",
+          "hkeaa_keywords": ["轉錄", "模板鏈", "互補鹼基配對", "mRNA 密碼子序列"]
+        }
+      },
+      {
+        "id": "translation",
+        "order": 3,
+        "en": {
+          "title": "Step 3: Translation (mRNA Codons → Polypeptide Chain)",
+          "location": "Cytoplasm (at Ribosomes)",
+          "summary": "The mRNA leaves the nucleus through a nuclear pore and attaches to a ribosome. Each mRNA codon specifies a particular amino acid brought by tRNA. At position 5, mRNA codon GCC (Allele T) specifies Alanine (Ala), whereas codon ACC (Allele t) specifies Threonine (Thr), altering the amino acid sequence of the polypeptide.",
+          "hkeaa_keywords": ["translation", "ribosome", "codon specifies amino acid", "amino acid sequence of polypeptide"]
+        },
+        "zh": {
+          "title": "步驟 3：轉譯（mRNA 密碼子 → 多肽鏈）",
+          "location": "細胞質（核糖體）",
+          "summary": "mRNA 經核孔離開細胞核並附著於核糖體上。每個 mRNA 密碼子決定由轉運核糖核酸（tRNA）運來的特定氨基酸。於第 5 位，等位基因 T 的密碼子 GCC 對應丙氨酸（Ala），而等位基因 t 的密碼子 ACC 則對應蘇氨酸（Thr），因而改變多肽鏈的氨基酸序列。",
+          "hkeaa_keywords": ["轉譯", "核糖體", "密碼子決定特定氨基酸", "多肽的氨基酸序列"]
+        }
+      },
+      {
+        "id": "protein_folding",
+        "order": 4,
+        "en": {
+          "title": "Step 4: Polypeptide Folding → 3D Enzyme Conformation",
+          "location": "Cytoplasm (and Endoplasmic Reticulum)",
+          "summary": "Because the sequence of amino acids determines how a polypeptide coils and folds, the Ala-containing polypeptide from Allele T folds into the normal specific 3D shape with a functional active site. Replacing Ala with Thr in Allele t alters the folding and distorts the active site, producing a non-functional enzyme.",
+          "hkeaa_keywords": ["specific three-dimensional shape / conformation", "active site shape", "functional vs non-functional enzyme"]
+        },
+        "zh": {
+          "title": "步驟 4：多肽摺疊 → 酶的三維形狀（立體構象）",
+          "location": "細胞質（及內質網）",
+          "summary": "由於氨基酸序列決定多肽鏈如何捲曲及摺疊，等位基因 T 所合成含 Ala 的多肽可摺疊成正常的特定三維形狀，具備功能性活性部位；等位基因 t 中 Thr 取代 Ala 會改變摺疊方式並令活性部位形狀變異，導致產生無功能酶。",
+          "hkeaa_keywords": ["特定三維形狀／立體構象", "活性部位形狀", "功能性酶對無功能酶"]
+        }
+      },
+      {
+        "id": "phenotype",
+        "order": 5,
+        "en": {
+          "title": "Step 5: Enzyme Activity → Observable Phenotype",
+          "location": "Whole Plant Organism",
+          "summary": "The active growth-promoting enzyme catalyses biochemical reactions needed for stem elongation, giving a tall stem (TT and Tt). When a plant is homozygous recessive (tt), no functional enzyme is produced, resulting in a short stem. Thus genotype controls phenotype via protein/enzyme function!",
+          "hkeaa_keywords": ["catalyses reaction", "observable phenotype", "sufficient functional enzyme in heterozygote Tt"]
+        },
+        "zh": {
+          "title": "步驟 5：酶的活性 → 可觀察表現型",
+          "location": "整株植物個體",
+          "summary": "具活性的促進生長酶能催化莖部伸長所需的生化反應，使植物表現高莖（TT 及 Tt）。若植物屬隱性純合子（tt），細胞無法產生具功能的酶，因而表現矮莖。由此可見，基因型是透過蛋白質／酶的功能決定表現型！",
+          "hkeaa_keywords": ["催化生化反應", "可觀察表現型", "雜合子 Tt 仍具足夠功能性酶"]
+        }
+      }
+    ],
+    "genotypes": [
+      {
+        "id": "TT",
+        "alleles_carried": ["T", "T"],
+        "enzyme_level": "high",
+        "phenotype_code": "tall",
+        "en": {
+          "label": "TT — Homozygous Dominant",
+          "zygosity": "Homozygous dominant",
+          "alleles_carried": "Two dominant T alleles (paternal T + maternal T; both carry codon 5 = GCC → Ala)",
+          "enzyme_outcome": "Both homologous chromosomes direct synthesis of functional growth-promoting enzyme (high enzyme activity).",
+          "phenotype_result": "Tall stem",
+          "dominance_explanation": "Both alleles code for the functional enzyme, so abundant active enzyme catalyses full stem elongation."
+        },
+        "zh": {
+          "label": "TT — 顯性純合子",
+          "zygosity": "顯性純合",
+          "alleles_carried": "兩個顯性等位基因 T（父源 T＋母源 T；第 5 個密碼子皆為 GCC → Ala）",
+          "enzyme_outcome": "兩條同源染色體均指導合成具功能的促進生長酶（酶活性高）。",
+          "phenotype_result": "高莖",
+          "dominance_explanation": "兩個等位基因均為功能性酶編碼，充足的活性酶催化莖部充分伸長。"
+        }
+      },
+      {
+        "id": "Tt",
+        "alleles_carried": ["T", "t"],
+        "enzyme_level": "sufficient",
+        "phenotype_code": "tall",
+        "en": {
+          "label": "Tt — Heterozygous",
+          "zygosity": "Heterozygous",
+          "alleles_carried": "One dominant T allele (GCC → Ala) + one recessive t allele (ACC → Thr)",
+          "enzyme_outcome": "Allele T produces functional enzyme while allele t produces non-functional enzyme; the functional enzyme from T alone is sufficient to catalyse normal stem growth.",
+          "phenotype_result": "Tall stem (masks effect of recessive t)",
+          "dominance_explanation": "Molecular basis of dominance: Allele T does NOT destroy or alter allele t! Both alleles remain intact and are transcribed, but the single T allele still produces enough functional enzyme to achieve the tall phenotype."
+        },
+        "zh": {
+          "label": "Tt — 雜合子",
+          "zygosity": "雜合",
+          "alleles_carried": "一個顯性等位基因 T（GCC → Ala）＋一個隱性等位基因 t（ACC → Thr）",
+          "enzyme_outcome": "等位基因 T 產生功能性酶，等位基因 t 產生無功能酶；單靠 T 所產生的功能性酶已足以催化正常莖部生長。",
+          "phenotype_result": "高莖（遮蓋了隱性 t 的效應）",
+          "dominance_explanation": "顯性的分子基礎：等位基因 T 並不會破壞或改變等位基因 t！兩個等位基因均完整保留並可進行轉錄，但單一個 T 已能指導合成足夠數量的功能性酶，因而表現出高莖。"
+        }
+      },
+      {
+        "id": "tt",
+        "alleles_carried": ["t", "t"],
+        "enzyme_level": "none",
+        "phenotype_code": "short",
+        "en": {
+          "label": "tt — Homozygous Recessive",
+          "zygosity": "Homozygous recessive",
+          "alleles_carried": "Two recessive t alleles (paternal t + maternal t; both carry codon 5 = ACC → Thr)",
+          "enzyme_outcome": "Only non-functional enzyme (altered active site due to Ala → Thr) is synthesised; functional enzyme activity = none.",
+          "phenotype_result": "Short stem",
+          "dominance_explanation": "Because neither homologous chromosome carries allele T, no functional growth-promoting enzyme is produced, so stem elongation is reduced and the recessive short-stem phenotype is expressed."
+        },
+        "zh": {
+          "label": "tt — 隱性純合子",
+          "zygosity": "隱性純合",
+          "alleles_carried": "兩個隱性等位基因 t（父源 t＋母源 t；第 5 個密碼子皆為 ACC → Thr）",
+          "enzyme_outcome": "細胞只能合成無功能的酶（因 Ala → Thr 令活性部位變異）；功能性酶活性為零。",
+          "phenotype_result": "矮莖",
+          "dominance_explanation": "由於兩條同源染色體均不含等位基因 T，細胞無法產生具功能的促進生長酶，莖部伸長受限，因而表現出隱性的矮莖特徵。"
+        }
+      }
+    ],
+    "hkeaa_sentence": {
+      "en": "Different alleles (T and t) have different DNA base sequences. During transcription, they form mRNA with different codon sequences (GCC vs ACC at codon 5), which during translation at ribosomes specifies a different amino acid sequence in the polypeptide (Ala vs Thr). This alters how the polypeptide folds into its specific three-dimensional conformation and active site shape, producing a functional growth-promoting enzyme (tall stem) from T versus a non-functional enzyme (short stem in tt) from t. In heterozygous Tt, allele T alone directs synthesis of sufficient functional enzyme, so T is dominant over t.",
+      "zh": "不同的等位基因（T 與 t）具有不同的 DNA 鹼基序列。轉錄時，它們分別合成出密碼子序列不同的信使核糖核酸（mRNA；第 5 個密碼子分別為 GCC 與 ACC），在核糖體進行轉譯時決定多肽鏈中不同的氨基酸序列（Ala 對 Thr）。這會改變多肽摺疊成的特定三維形狀及活性部位形狀，使 T 產生具功能的促進生長酶（表現高莖），而 t 則產生無功能酶（純合 tt 表現矮莖）。在雜合子 Tt 中，單一個等位基因 T 已足以指導合成足夠數量的功能性酶，故 T 對 t 呈顯性。"
+    }
+  },
+  "comparison_tables": [
+    {
+      "id": "chromatin_vs_chromosome",
+      "columns": 2,
+      "en": {
+        "title": "Chromatin vs Chromosome",
+        "left_header": "Chromatin",
+        "right_header": "Chromosome",
+        "takeaway": "Same chemical material (DNA + histone proteins); different condensation state and cell-cycle stage."
+      },
+      "zh": {
+        "title": "染色質 vs 染色體",
+        "left_header": "染色質",
+        "right_header": "染色體",
+        "takeaway": "兩者化學成分完全相同（DNA＋組蛋白），只是捲縮程度及所處細胞週期階段不同。"
+      },
+      "rows": [
+        {
+          "criterion_en": "Chemical composition",
+          "criterion_zh": "化學成分",
+          "left_en": "DNA coiled around histone proteins",
+          "left_zh": "DNA 纏繞著組蛋白",
+          "right_en": "DNA coiled around histone proteins (chemically identical)",
+          "right_zh": "DNA 纏繞著組蛋白（化學成分完全相同）"
+        },
+        {
+          "criterion_en": "Degree of coiling & appearance",
+          "criterion_zh": "捲縮程度及形態",
+          "left_en": "Uncoiled, long, thin, thread-like network",
+          "left_zh": "鬆散、細長、呈絲狀網絡",
+          "right_en": "Tightly coiled (condensed), short, thick rod- or X-shaped structures",
+          "right_zh": "高度捲縮（凝縮）、呈粗短棒狀或 X 形獨立結構"
+        },
+        {
+          "criterion_en": "Cell-cycle stage observed",
+          "criterion_zh": "出現的細胞週期階段",
+          "left_en": "Interphase (both before and after DNA replication)",
+          "left_zh": "間期（DNA 複製前及複製後）",
+          "right_en": "Nuclear division (prophase, metaphase, anaphase, telophase)",
+          "right_zh": "核分裂期（前期、中期、後期、末期）"
+        },
+        {
+          "criterion_en": "Visibility under light microscope",
+          "criterion_zh": "光學顯微鏡下的可見度",
+          "left_en": "Individual structures cannot be clearly distinguished",
+          "left_zh": "未能清晰分辨獨立個體",
+          "right_en": "Clearly visible as distinct bodies when stained",
+          "right_zh": "經染色後清晰可見為獨立結構"
+        },
+        {
+          "criterion_en": "Functional significance",
+          "criterion_zh": "功能意義",
+          "left_en": "Loose structure allows DNA replication and transcription (gene expression)",
+          "left_zh": "鬆散狀態有利於進行 DNA 複製及轉錄（基因表現）",
+          "right_en": "Compact form prevents tangling/breakage during separation to opposite poles",
+          "right_zh": "緊密形態可防止分裂移向兩極時纏結或斷裂"
+        }
+      ]
+    },
+    {
+      "id": "homologous_vs_sister",
+      "columns": 2,
+      "en": {
+        "title": "Homologous Chromosomes vs Sister Chromatids",
+        "left_header": "Homologous Chromosomes",
+        "right_header": "Sister Chromatids",
+        "takeaway": "Homologous pair = 2 chromosomes (2 centromeres, paternal + maternal). Sister chromatids = 2 halves of 1 duplicated chromosome (1 centromere)."
+      },
+      "zh": {
+        "title": "同源染色體 vs 姊妹染色單體",
+        "left_header": "同源染色體",
+        "right_header": "姊妹染色單體",
+        "takeaway": "同源染色體對 = 2 條染色體（2 個著絲點，一父一母）；姊妹染色單體 = 單條已複製染色體的兩條副本（共用 1 個著絲點）。"
+      },
+      "rows": [
+        {
+          "criterion_en": "Origin",
+          "criterion_zh": "來源",
+          "left_en": "One inherited from father (paternal) and one from mother (maternal)",
+          "left_zh": "一條來自父本（父源），一條來自母本（母源）",
+          "right_en": "Produced by DNA replication of a single chromosome during interphase",
+          "right_zh": "由單一條染色體於間期進行 DNA 複製而產生"
+        },
+        {
+          "criterion_en": "Centromere & chromosome count",
+          "criterion_zh": "著絲點與染色體數目",
+          "left_en": "2 separate centromeres → count as 2 chromosomes",
+          "left_zh": "2 個獨立著絲點 → 計作 2 條染色體",
+          "right_en": "Joined at 1 shared centromere → together count as 1 duplicated chromosome",
+          "right_zh": "連接於同 1 個著絲點 → 合共只計作 1 條已複製染色體"
+        },
+        {
+          "criterion_en": "Genetic identity (alleles carried)",
+          "criterion_zh": "遺傳相同性（所載等位基因）",
+          "left_en": "Carry genes for the same characteristics at the same loci, with the same OR different alleles (e.g. T and t)",
+          "left_zh": "於相同基因座載有控制相同特徵的基因，等位基因可相同或不同（如 T 與 t）",
+          "right_en": "Genetically identical right after replication (barring mutation), EXCEPT after crossing over in Meiosis Prophase I",
+          "right_zh": "複製後遺傳上完全相同（無突變時），惟減數分裂前期 I 發生互換後可帶有不同等位基因"
+        },
+        {
+          "criterion_en": "When they separate",
+          "criterion_zh": "分離時期",
+          "left_en": "Anaphase I of meiosis (do NOT pair or separate as pairs in mitosis)",
+          "left_zh": "減數分裂後期 I（有絲分裂中不會配對或成對分離）",
+          "right_en": "Anaphase of mitosis and Anaphase II of meiosis (centromeres split)",
+          "right_zh": "有絲分裂後期及減數分裂後期 II（著絲點分裂）"
+        },
+        {
+          "criterion_en": "Involvement in crossing over",
+          "criterion_zh": "是否參與互換",
+          "left_en": "Crossing over occurs between non-sister chromatids of homologous chromosomes",
+          "left_zh": "互換發生於同源染色體的非姊妹染色單體之間",
+          "right_en": "Crossing over does NOT occur between sister chromatids (no new allele combination)",
+          "right_zh": "姊妹染色單體之間不會進行產生新組合的互換"
+        }
+      ]
+    },
+    {
+      "id": "gene_vs_allele",
+      "columns": 2,
+      "en": {
+        "title": "Gene vs Allele",
+        "left_header": "Gene",
+        "right_header": "Allele",
+        "takeaway": "A gene defines WHICH characteristic (e.g. stem height); alleles define WHICH alternative version (e.g. T tall vs t short) at that same gene locus."
+      },
+      "zh": {
+        "title": "基因 vs 等位基因",
+        "left_header": "基因",
+        "right_header": "等位基因",
+        "takeaway": "基因決定「哪一種特徵」（如莖高）；等位基因則是同一基因座上該基因的「不同版本」（如高莖 T 與矮莖 t）。"
+      },
+      "rows": [
+        {
+          "criterion_en": "Definition",
+          "criterion_zh": "定義",
+          "left_en": "A specific segment of DNA coding for a polypeptide that controls a characteristic",
+          "left_zh": "一段為特定多肽編碼並控制某種特徵的特定 DNA 片段",
+          "right_en": "An alternative form of the same gene differing slightly in DNA base sequence",
+          "right_zh": "同一基因的不同形式，其 DNA 鹼基序列略有差異"
+        },
+        {
+          "criterion_en": "Location (gene locus)",
+          "criterion_zh": "位置（基因座）",
+          "left_en": "Each different gene occupies its own fixed gene locus along a chromosome",
+          "left_zh": "不同基因各自佔據染色體上不同的固定基因座",
+          "right_en": "Alleles of the same gene occupy the EXACT SAME gene locus on homologous chromosomes",
+          "right_zh": "同一基因的不同等位基因位於同源染色體上的完全相同基因座"
+        },
+        {
+          "criterion_en": "Example in our model",
+          "criterion_zh": "本模型例子",
+          "left_en": "Stem height gene (Locus 1); Seed shape gene (Locus 2)",
+          "left_zh": "莖高基因（基因座 1）；種子形狀基因（基因座 2）",
+          "right_en": "T (tall) and t (short) at Locus 1; R (round) and r (wrinkled) at Locus 2",
+          "right_zh": "基因座 1 的 T（高莖）與 t（矮莖）；基因座 2 的 R（圓形）與 r（皺縮）"
+        },
+        {
+          "criterion_en": "Number per diploid cell (for one trait)",
+          "criterion_zh": "單一特徵在二倍體細胞中的情況",
+          "left_en": "1 gene type controlling that characteristic (located on a homologous pair)",
+          "left_zh": "1 種控制該特徵的基因（分布於一對同源染色體上）",
+          "right_en": "2 alleles carried in a diploid cell (e.g. TT, Tt, or tt — one on each homologue)",
+          "right_zh": "二倍體細胞載有 2 個等位基因（如 TT、Tt 或 tt，每條同源染色體各一）"
+        },
+        {
+          "criterion_en": "Dominant / recessive relationship",
+          "criterion_zh": "顯性／隱性關係",
+          "left_en": "Not described as dominant or recessive",
+          "left_zh": "不以顯性或隱性形容整個基因",
+          "right_en": "Expressed as dominant (e.g. T) or recessive (e.g. t) in heterozygotes",
+          "right_zh": "在雜合子中表現出顯性（如 T）與隱性（如 t）關係"
+        }
+      ]
+    },
+    {
+      "id": "dna_gene_chromosome",
+      "columns": 3,
+      "en": {
+        "title": "DNA vs Gene vs Chromosome",
+        "col1_header": "DNA",
+        "col2_header": "Gene",
+        "col3_header": "Chromosome",
+        "takeaway": "Hierarchy from smallest functional unit to whole structure: Many genes sit along 1 continuous DNA molecule; 1 DNA molecule coiled around histone proteins forms 1 unduplicated chromosome (or 2 DNA molecules in 1 duplicated chromosome)."
+      },
+      "zh": {
+        "title": "DNA vs 基因 vs 染色體",
+        "col1_header": "脫氧核糖核酸 (DNA)",
+        "col2_header": "基因",
+        "col3_header": "染色體",
+        "takeaway": "層級關係：大量基因排列於 1 條連續 DNA 分子上；1 條 DNA 分子纏繞組蛋白構成 1 條未複製染色體（已複製染色體則含 2 條 DNA 分子）。"
+      },
+      "rows": [
+        {
+          "criterion_en": "Nature / category",
+          "criterion_zh": "本質／類別",
+          "col1_en": "Double-helix chemical macromolecule (nucleic acid)",
+          "col1_zh": "雙螺旋化學大分子（核酸）",
+          "col2_en": "Specific functional segment of DNA",
+          "col2_zh": "DNA 上的特定功能片段",
+          "col3_en": "Condensed structure of DNA coiled around histone proteins",
+          "col3_zh": "DNA 纏繞組蛋白高度捲縮而成的結構"
+        },
+        {
+          "criterion_en": "Relative scale",
+          "criterion_zh": "相對尺度",
+          "col1_en": "Molecular chain (~2 nm wide)",
+          "col1_zh": "分子長鏈（闊約 2 納米）",
+          "col2_en": "Shorter region along one DNA molecule",
+          "col2_zh": "單條 DNA 分子上的其中一段",
+          "col3_en": "Microscopic body (~1–5 µm long when condensed)",
+          "col3_zh": "顯微結構（捲縮時長約 1–5 微米）"
+        },
+        {
+          "criterion_en": "Primary biological role",
+          "criterion_zh": "主要生物學功能",
+          "col1_en": "Stores hereditary information in base sequence (A, T, C, G)",
+          "col1_zh": "透過鹼基序列（A、T、C、G）儲存遺傳訊息",
+          "col2_en": "Codes for a polypeptide to control a characteristic",
+          "col2_zh": "為多肽編碼以控制特定特徵",
+          "col3_en": "Packages and distributes DNA accurately during cell division",
+          "col3_zh": "在細胞分裂時保護並準確分配 DNA 至子細胞"
+        },
+        {
+          "criterion_en": "Count in 1 duplicated chromosome",
+          "criterion_zh": "1 條已複製染色體內所含數量",
+          "col1_en": "2 double-stranded DNA molecules (1 per sister chromatid; identical prior to any crossing over)",
+          "col1_zh": "2 條雙鏈 DNA 分子（每條姊妹染色單體各含 1 條；互換前遺傳相同）",
+          "col2_en": "Hundreds to thousands of different genes (each present in 2 copies)",
+          "col2_zh": "數百至數千個不同基因（每個基因各有 2 份副本）",
+          "col3_en": "1 chromosome (1 centromere, 2 sister chromatids)",
+          "col3_zh": "1 條染色體（1 個著絲點、2 條姊妹染色單體）"
+        },
+        {
+          "criterion_en": "Count in our 2n = 6 cell (Before replication vs Metaphase)",
+          "criterion_zh": "2n = 6 模型細胞內數量（間期複製前 vs 中期）",
+          "col1_en": "6 DNA molecules (Before rep.) → 12 DNA molecules (Metaphase)",
+          "col1_zh": "6 條 DNA 分子（複製前）→ 12 條 DNA 分子（中期）",
+          "col2_en": "Same set of gene loci throughout (each gene duplicated before division)",
+          "col2_zh": "基因座種類維持不變（分裂前每個基因各複製一份）",
+          "col3_en": "6 chromosomes (Before rep.) → STILL 6 chromosomes (Metaphase)",
+          "col3_zh": "6 條染色體（複製前）→ 仍為 6 條染色體（中期）"
+        }
+      ]
+    }
+  ],
+  "forbidden_misconceptions": [
+    {
+      "id": "replication_doubles_chromosomes",
+      "en": {
+        "myth": "DNA replication doubles the number of chromosomes in the cell (from 2n = 6 to 12 chromosomes or 4n).",
+        "truth": "DNA replication doubles ONLY the amount of DNA (2C → 4C) by forming two sister chromatids joined at ONE shared centromere. Because centromere count stays 6, chromosome count stays 6 (still 2n = 6).",
+        "why_tested": "HKEAA frequently gives DNA-content graphs (2C → 4C) alongside chromosome-number tables to catch students who equate DNA replication with chromosome-number doubling."
+      },
+      "zh": {
+        "myth": "DNA 複製會令細胞內的染色體數目加倍（由 2n = 6 變成 12 條或 4n）。",
+        "truth": "DNA 複製只會令 DNA 含量加倍（2C → 4C），使每條染色體形成兩條連於同 1 個著絲點的姊妹染色單體。由於著絲點數目維持 6 個，染色體數目仍為 6 條（依然是 2n = 6）。",
+        "why_tested": "考評局常把 DNA 含量變化圖（2C → 4C）與染色體數目表並置，專門測試考生是否把 DNA 複製誤當成染色體數目加倍。"
+      },
+      "forbidden_substrings": [
+        "DNA replication doubles the number of chromosomes",
+        "chromosome number doubles during interphase",
+        "chromosome number doubles during S phase",
+        "becomes 4n after DNA replication",
+        "DNA 複製會令染色體數目加倍",
+        "間期時染色體數目加倍",
+        "DNA 複製後變成 4n"
+      ]
+    },
+    {
+      "id": "x_shape_is_two_chromosomes_or_bivalent",
+      "en": {
+        "myth": "One X-shaped structure represents two chromosomes, a pair of homologous chromosomes, or a bivalent.",
+        "truth": "One X-shaped structure has only ONE centromere, so it is ONE single duplicated chromosome made of two sister chromatids (either paternal OR maternal, never both). A homologous pair (or bivalent in Prophase I) consists of TWO separate X-shaped chromosomes (2 centromeres).",
+        "why_tested": "Students visually see two vertical rods in an 'X' and miscount 1 duplicated chromosome as 2 chromosomes or confuse sister chromatids with homologous chromosomes."
+      },
+      "zh": {
+        "myth": "一個 X 形結構代表兩條染色體、一對同源染色體或一個二價體。",
+        "truth": "一個 X 形結構只有 1 個著絲點，因此僅為「1 條已複製染色體」，由兩條姊妹染色單體構成（只屬父源或母源其中之一）。一對同源染色體（於前期 I 配對成二價體）必定包含 2 條獨立的染色體（2 個著絲點）。",
+        "why_tested": "學生常因 X 形看似由兩條棒組成，誤將 1 條已複製染色體錯數成 2 條，或把姊妹染色單體誤當成一對同源染色體。"
+      },
+      "forbidden_substrings": [
+        "an X-shaped chromosome is a homologous pair",
+        "a single duplicated chromosome is a bivalent",
+        "each X-shaped structure is two chromosomes",
+        "one X-shaped chromosome is a bivalent",
+        "一個 X 形結構是一對同源染色體",
+        "單條已複製染色體是二價體",
+        "每個 X 形結構是兩條染色體"
+      ]
+    },
+    {
+      "id": "chromatin_and_chromosome_different_substances",
+      "en": {
+        "myth": "Chromatin and chromosomes are made of different chemical substances (or chromatin changes chemically into chromosomes).",
+        "truth": "Chromatin and chromosomes are chemically the EXACT SAME material: DNA coiled around histone proteins. They differ only in their degree of coiling/condensation and the cell-cycle stage in which they are observed.",
+        "why_tested": "A classic short-question trap asking students to distinguish chromatin from chromosomes without inventing nonexistent chemical differences."
+      },
+      "zh": {
+        "myth": "染色質和染色體由不同的化學物質組成（或染色質經化學變化轉化成染色體）。",
+        "truth": "染色質和染色體在化學上屬於完全相同的物質——同樣是纏繞著組蛋白的 DNA。兩者僅在捲縮（凝縮）程度及出現的細胞週期階段有所不同。",
+        "why_tested": "文憑試短答題常考染色質與染色體的比較，藉此篩走誤以為兩者化學成分有異的考生。"
+      },
+      "forbidden_substrings": [
+        "chromatin turns into a different substance",
+        "chromatin and chromosomes are chemically different",
+        "chromatin is made of protein while chromosomes are made of DNA",
+        "染色質和染色體由不同化學物質組成",
+        "染色質化學成分與染色體不同"
+      ]
+    },
+    {
+      "id": "sister_chromatids_always_identical_after_crossing_over",
+      "en": {
+        "myth": "Sister chromatids are always 100% genetically identical in every stage of mitosis and meiosis, or crossing over happens between sister chromatids.",
+        "truth": "Sister chromatids are genetically identical immediately after DNA replication (assuming no mutation) and throughout mitosis. However, during Prophase I of meiosis, crossing over occurs between NON-SISTER chromatids of homologous chromosomes, so sister chromatids of the same chromosome may carry different alleles afterwards.",
+        "why_tested": "A prime 5** discriminator in HKDSE Paper 1 structured questions on meiosis and sources of genetic variation."
+      },
+      "zh": {
+        "myth": "姊妹染色單體在有絲分裂和減數分裂的所有階段中都必定 100% 遺傳相同，或互換發生於姊妹染色單體之間。",
+        "truth": "姊妹染色單體在 DNA 複製後（無突變時）及整個有絲分裂過程中均遺傳相同；但在減數分裂前期 I，同源染色體的「非姊妹染色單體」之間會發生互換，令同一條染色體上的兩條姊妹染色單體其後可能載有不同等位基因。",
+        "why_tested": "此概念是文憑試卷一減數分裂及遺傳變異長問答中，區分 5* 與 5** 考生的關鍵難點。"
+      },
+      "forbidden_substrings": [
+        "sister chromatids are always genetically identical in all stages",
+        "crossing over occurs between sister chromatids",
+        "crossing over happens between sister chromatids",
+        "姊妹染色單體在任何階段都必定完全相同",
+        "互換發生於姊妹染色單體之間"
+      ]
+    },
+    {
+      "id": "anaphase_still_sister_chromatids",
+      "en": {
+        "myth": "During anaphase, the separated structures pulled to opposite poles are still sister chromatids, so chromosome number stays 6 throughout mitosis.",
+        "truth": "Once centromeres split in anaphase, sister chromatids separate and IMMEDIATELY become independent daughter chromosomes (sister chromatids = 0). Inside the dividing cell (before cytokinesis), chromosome number temporarily doubles from 6 to 12, then halves to 6 per daughter cell upon cytokinesis.",
+        "why_tested": "HKEAA loves testing the exact moment chromosome number doubles (anaphase, NOT interphase!) and penalizes candidates who still write 'chromatids' after centromere splitting."
+      },
+      "zh": {
+        "myth": "在後期，分離並移向細胞兩極的結構仍稱為姊妹染色單體，故有絲分裂全程染色體數目維持 6 條不變。",
+        "truth": "一旦著絲點在後期分裂，分離的結構即刻成為獨立的子染色體（姊妹染色單體數目變成 0）。在胞質分裂前，單一分裂細胞內的染色體數目暫時由 6 條加倍至 12 條，直至胞質分裂後才回復至每個子細胞 6 條。",
+        "why_tested": "考評局極常考核染色體數目真正加倍的時刻（是後期而非間期！），並會對後期仍稱作「染色單體」的答案扣分。"
+      },
+      "forbidden_substrings": [
+        "separated sister chromatids remain chromatids in anaphase",
+        "chromosome number stays the same during anaphase",
+        "chromosome number never doubles during mitosis",
+        "後期分離後仍稱為姊妹染色單體",
+        "後期細胞內染色體數目沒有改變"
+      ]
+    },
+    {
+      "id": "gene_and_allele_interchangeable",
+      "en": {
+        "myth": "Gene and allele are synonyms; dominant T and recessive t are two different genes located at different loci.",
+        "truth": "A gene is a DNA segment controlling a characteristic (e.g. stem height), whereas alleles (T and t) are alternative forms of the SAME gene occupying the SAME gene locus on a pair of homologous chromosomes.",
+        "why_tested": "In HKDSE genetics questions, imprecise wording such as 'tall gene T and short gene t' loses conceptual marks when the distinction between gene and allele is assessed."
+      },
+      "zh": {
+        "myth": "基因與等位基因是同義詞；顯性 T 與隱性 t 是位於不同基因座上的兩個不同基因。",
+        "truth": "基因是控制某種特徵的 DNA 片段（例如莖高基因），而等位基因（T 與 t）則是位於同源染色體上「同一基因座」、屬「同一基因」的不同形式。",
+        "why_tested": "在文憑試遺傳學題目中，若籠統寫成「高莖基因 T 和矮莖基因 t」而混淆基因與等位基因的關係，在考核概念定義時容易失分。"
+      },
+      "forbidden_substrings": [
+        "T and t are two different genes",
+        "gene and allele are synonyms",
+        "alleles occupy different gene loci",
+        "T 和 t 是兩個不同的基因",
+        "基因與等位基因是同義詞",
+        "等位基因位於不同基因座"
+      ]
+    },
+    {
+      "id": "different_organs_different_genes",
+      "en": {
+        "myth": "Nucleated body cells in different organs of the same person (such as skeletal muscle cells and salivary gland cells) have different DNA or contain only the genes needed for their own organ.",
+        "truth": "All nucleated body cells of the same individual originate from the same single zygote through mitosis, so they possess the EXACT SAME DNA and complete set of genes. Different cell structures and functions arise from differential gene expression — different subsets of genes are switched on or off to synthesise different sets of proteins.",
+        "why_tested": "A high-frequency HKDSE Paper 1 trap testing whether candidates mistakenly explain specialisation by claiming organs hold different genes or discard unused genes."
+      },
+      "zh": {
+        "myth": "同一個人不同器官的體細胞（例如骨骼肌細胞與唾液腺細胞）擁有不同的 DNA 或只保留該器官所需的基因。",
+        "truth": "同一個體所有具細胞核的體細胞均由同一個受精卵經有絲分裂衍生而成，因此擁有完全相同的 DNA 及同一套完整基因。不同結構與功能源於「選擇性基因表現」——不同細胞開啟及關閉不同組合的基因，從而合成不同的蛋白質。",
+        "why_tested": "文憑試卷一高頻考點，專門篩走誤以為細胞特化是因為各器官擁有不同基因或丟棄無用基因的考生。"
+      },
+      "forbidden_substrings": [
+        "different organs of the same person have different DNA",
+        "muscle cells and salivary gland cells have different genes",
+        "cells lose unneeded genes during differentiation",
+        "muscle cells do not contain the insulin gene",
+        "不同器官的細胞含有不同的基因",
+        "肌肉細胞不含胰島素基因",
+        "細胞分化時會失去不需要的基因"
+      ]
+    },
+    {
+      "id": "allele_directly_is_trait",
+      "en": {
+        "myth": "Alleles or genes directly ARE the physical trait or protein itself, or in a heterozygous Tt individual the dominant allele T destroys or deletes the recessive allele t.",
+        "truth": "Alleles are DNA segments with slightly different base sequences that code (via mRNA transcription and ribosomal translation) for polypeptides with different amino acid sequences and 3D protein/enzyme shapes. In heterozygous Tt, allele t remains physically present and unchanged on its chromosome, but functional enzyme synthesised from dominant allele T is sufficient to produce the dominant tall phenotype.",
+        "why_tested": "HKEAA marking schemes strictly penalise answers that equate genes directly with proteins/traits or claim that dominant alleles 'destroy', 'delete', or 'overwrite' recessive alleles."
+      },
+      "zh": {
+        "myth": "等位基因或基因本身直接就是表現型特徵或蛋白質，或者在雜合子 Tt 中顯性等位基因 T 會消滅或刪除隱性等位基因 t。",
+        "truth": "等位基因是鹼基序列略有差異的 DNA 片段，透過轉錄（mRNA）及轉譯為不同氨基酸序列及三維形狀的多肽／酶編碼。在雜合子 Tt 中，等位基因 t 在染色體上依然完整存在且未被改變，只因單一顯性等位基因 T 所合成的功能性酶已足以表現高莖特徵。",
+        "why_tested": "考評局評分準則會嚴格扣分予把基因直接等同蛋白質／特徵，或誤寫顯性等位基因會「消滅／刪除」隱性等位基因的答法。"
+      },
+      "forbidden_substrings": [
+        "dominant allele destroys the recessive allele",
+        "dominant allele deletes the recessive allele",
+        "an allele is a protein",
+        "a gene is directly a physical trait",
+        "顯性等位基因會消滅隱性等位基因",
+        "顯性等位基因會刪除隱性等位基因",
+        "等位基因本身就是蛋白質"
+      ]
+    }
+  ],
+  "quiz_traps": [
+    {
+      "id": "q1_single_x_count",
+      "difficulty": "foundation",
+      "visual_preset": "single_x_chromosome",
+      "correct_index": 1,
+      "related_terms": ["chromosome", "centromere", "sister_chromatids"],
+      "en": {
+        "question": "The diagram shows a single condensed X-shaped structure observed at metaphase, carrying allele T on both sides (upper arms). How many chromosomes, centromeres, and sister chromatids are shown?",
+        "options": [
+          "2 chromosomes, 1 centromere, 2 sister chromatids",
+          "1 chromosome, 1 centromere, 2 sister chromatids",
+          "2 homologous chromosomes, 2 centromeres, 0 sister chromatids",
+          "1 chromosome, 2 centromeres, 4 sister chromatids"
+        ],
+        "explanation": "Chromosome count ALWAYS equals centromere count. This X-shaped structure has only 1 centromere holding 2 sister chromatids together, so it is 1 duplicated chromosome (containing 2 DNA molecules), NOT 2 chromosomes and NOT a homologous pair."
+      },
+      "zh": {
+        "question": "圖示中期觀察到的一個高度捲縮 X 形結構，其兩側均載有等位基因 T。圖中顯示了多少條染色體、多少個著絲點及多少條姊妹染色單體？",
+        "options": [
+          "2 條染色體、1 個著絲點、2 條姊妹染色單體",
+          "1 條染色體、1 個著絲點、2 條姊妹染色單體",
+          "2 條同源染色體、2 個著絲點、0 條姊妹染色單體",
+          "1 條染色體、2 個著絲點、4 條姊妹染色單體"
+        ],
+        "explanation": "染色體數目永遠等於著絲點數目。這個 X 形結構只有 1 個著絲點把 2 條姊妹染色單體連接在一起，因此只計作 1 條已複製染色體（含 2 條 DNA 分子），既非 2 條染色體，亦非同源染色體對。"
+      }
+    },
+    {
+      "id": "q2_interphase_chromatin",
+      "difficulty": "foundation",
+      "visual_preset": "interphase_chromatin",
+      "correct_index": 2,
+      "related_terms": ["chromatin", "chromosome", "histone_protein", "dna"],
+      "en": {
+        "question": "The diagram compares the genetic material of the same diploid cell during interphase (left) and mitotic metaphase (right). Which statement is biologically CORRECT?",
+        "options": [
+          "Chromatin consists only of histone proteins, whereas chromosomes consist only of DNA.",
+          "Genes are present only on condensed chromosomes and disappear when chromatin uncoils.",
+          "Both chromatin and chromosomes are chemically identical (DNA coiled around histone proteins), differing mainly in their degree of coiling.",
+          "Chromatin is found only in haploid gametes, whereas chromosomes are found only in diploid body cells."
+        ],
+        "explanation": "Chromatin (interphase) and chromosomes (nuclear division) are chemically the exact same material: DNA coiled around histone proteins. Tight coiling during division makes chromosomes short, thick, and visible under a light microscope."
+      },
+      "zh": {
+        "question": "圖示同一個二倍體細胞在間期（左）與有絲分裂中期（右）的遺傳物質形態。下列哪項敘述在生物學上正確？",
+        "options": [
+          "染色質只由組蛋白組成，而染色體只由 DNA 組成。",
+          "基因只存在於捲縮的染色體上，當染色質解開時便會消失。",
+          "染色質與染色體的化學成分完全相同（均為纏繞組蛋白的 DNA），主要分別在於捲縮程度不同。",
+          "染色質只存在於單倍體配子，而染色體只存在於二倍體體細胞。"
+        ],
+        "explanation": "間期的染色質與核分裂期的染色體在化學上完全相同，均由 DNA 纏繞組蛋白構成；核分裂時緊密捲縮令染色體變短變粗，從而在光學顯微鏡下清晰可見。"
+      }
+    },
+    {
+      "id": "q3_gene_vs_allele",
+      "difficulty": "foundation",
+      "visual_preset": "gene_vs_allele",
+      "correct_index": 0,
+      "related_terms": ["gene", "allele", "gene_locus", "dna"],
+      "en": {
+        "question": "At the exact same locus on the upper arm of Pair 1, the paternal chromosome carries T (tall stem) and the maternal chromosome carries t (short stem), differing by a slight change in DNA base sequence. Which description of T and t is MOST accurate?",
+        "options": [
+          "T and t are alleles — alternative forms of the same gene occupying the same gene locus on homologous chromosomes.",
+          "T and t are two different genes occupying different loci on sister chromatids.",
+          "T is a gene whereas t is a chromosome controlling a contrasting characteristic.",
+          "T and t must be located on two non-homologous chromosomes so that both can fit in the nucleus."
+        ],
+        "explanation": "Both T and t control the same characteristic (stem height) and occupy the exact same gene locus on a pair of homologous chromosomes. Therefore, they are alternative forms (alleles) of the SAME gene, not two different genes."
+      },
+      "zh": {
+        "question": "在第 1 對同源染色體上臂的同一位置，父源染色體載有 T（高莖），母源染色體載有 t（矮莖），兩者的 DNA 鹼基序列略有差異。下列對 T 與 t 的描述何者最準確？",
+        "options": [
+          "T 與 t 是等位基因——屬同一基因的不同形式，位於同源染色體上的同一基因座。",
+          "T 與 t 是兩個不同的基因，位於姊妹染色單體上的不同基因座。",
+          "T 是一個基因，而 t 是一條控制相對特徵的染色體。",
+          "T 與 t 必須位於兩條非同源染色體上，才能同時容納於細胞核內。"
+        ],
+        "explanation": "T 與 t 均控制同一特徵（莖的高度），且位於同源染色體上完全相同的基因座，因此它們屬「同一基因」的不同形式（等位基因），並非兩個不同基因。"
+      }
+    },
+    {
+      "id": "q4_replication_count",
+      "difficulty": "dse_trap",
+      "visual_preset": "replication_count",
+      "correct_index": 3,
+      "related_terms": ["chromosome", "dna", "sister_chromatids", "centromere", "ploidy_state"],
+      "en": {
+        "question": "A diploid body cell with 2n = 6 undergoes DNA replication during interphase. Immediately after DNA replication (before nuclear division begins), what are the chromosome number and the number of double-stranded DNA molecules in the nucleus?",
+        "options": [
+          "12 chromosomes and 12 DNA molecules",
+          "12 chromosomes and 6 DNA molecules",
+          "6 chromosomes and 6 DNA molecules",
+          "6 chromosomes and 12 DNA molecules"
+        ],
+        "explanation": "DNA replication doubles the number of double-stranded DNA molecules from 6 to 12 (2C → 4C), forming 12 sister chromatids joined in pairs at 6 centromeres. Because the centromere count stays 6, the chromosome number remains 6 (still 2n = 6)!"
+      },
+      "zh": {
+        "question": "一個 2n = 6 的二倍體體細胞在間期進行 DNA 複製。在 DNA 複製剛完成後（核分裂開始前），細胞核內的染色體數目及雙鏈 DNA 分子數目分別是多少？",
+        "options": [
+          "12 條染色體及 12 條 DNA 分子",
+          "12 條染色體及 6 條 DNA 分子",
+          "6 條染色體及 6 條 DNA 分子",
+          "6 條染色體及 12 條 DNA 分子"
+        ],
+        "explanation": "DNA 複製令雙鏈 DNA 分子數目由 6 條加倍至 12 條（2C → 4C），形成 12 條姊妹染色單體，成對連接於 6 個著絲點上。由於著絲點數目維持 6 個，染色體數目仍為 6 條（依然是 2n = 6）！"
+      }
+    },
+    {
+      "id": "q5_homologous_pair_Tt",
+      "difficulty": "dse_trap",
+      "visual_preset": "homologous_pair_Tt",
+      "correct_index": 1,
+      "related_terms": ["homologous_chromosomes", "sister_chromatids", "non_sister_chromatids", "allele"],
+      "en": {
+        "question": "The diagram shows a duplicated homologous pair (paternal chromosome carrying T; maternal chromosome carrying t) before crossing over. Bracket X links the two chromatids of the paternal chromosome; Bracket Y links one paternal chromatid and one maternal chromatid. Which row is CORRECT?",
+        "options": [
+          "X = homologous chromosomes (carry T and t); Y = sister chromatids (both carry T)",
+          "X = sister chromatids (both carry T); Y = non-sister chromatids (carry T and t)",
+          "X = non-sister chromatids (both carry T); Y = sister chromatids (carry T and t)",
+          "X = two separate chromosomes (2 centromeres); Y = one duplicated chromosome (1 centromere)"
+        ],
+        "explanation": "Bracket X joins the two halves of ONE duplicated paternal chromosome sharing 1 centromere — they are sister chromatids (both carry T before crossing over). Bracket Y spans across two different chromosomes of the homologous pair — they are non-sister chromatids carrying contrasting alleles T and t."
+      },
+      "zh": {
+        "question": "圖示互換前一對已複製的同源染色體（父源載有 T；母源載有 t）。括號 X 指向父源染色體的兩條染色單體；括號 Y 指向一條父源染色單體及一條母源染色單體。下列哪項配對正確？",
+        "options": [
+          "X = 同源染色體（載有 T 與 t）；Y = 姊妹染色單體（兩者均載有 T）",
+          "X = 姊妹染色單體（兩者均載有 T）；Y = 非姊妹染色單體（載有 T 與 t）",
+          "X = 非姊妹染色單體（兩者均載有 T）；Y = 姊妹染色單體（載有 T 與 t）",
+          "X = 兩條獨立染色體（2 個著絲點）；Y = 一條已複製染色體（1 個著絲點）"
+        ],
+        "explanation": "括號 X 指向同屬 1 條已複製父源染色體、共用 1 個著絲點的兩條副本——即姊妹染色單體（互換前兩者均載有 T）。括號 Y 跨越同源染色體對的兩條不同染色體——即非姊妹染色單體，分別載有不同等位基因 T 與 t。"
+      }
+    },
+    {
+      "id": "q6_anaphase_2n6",
+      "difficulty": "dse_trap",
+      "visual_preset": "anaphase_2n6",
+      "correct_index": 2,
+      "related_terms": ["chromosome", "centromere", "sister_chromatids", "ploidy_state"],
+      "en": {
+        "question": "Our 2n = 6 cell has reached mitotic anaphase: centromeres have split, pulling 6 structures to the left pole and 6 to the right pole, while the cell membrane has NOT yet divided. How many chromosomes and sister chromatids are present inside this dividing cell right now?",
+        "options": [
+          "6 chromosomes and 12 sister chromatids",
+          "6 chromosomes and 0 sister chromatids",
+          "12 chromosomes and 0 sister chromatids",
+          "12 chromosomes and 12 sister chromatids"
+        ],
+        "explanation": "The instant centromeres split in anaphase, separated sister chromatids immediately become independent daughter chromosomes (6 moving to each pole)! With 12 separate centromeres inside one undivided cell, there are temporarily 12 chromosomes and 0 sister chromatids until cytokinesis restores 6 chromosomes per daughter cell."
+      },
+      "zh": {
+        "question": "2n = 6 模型細胞已進入有絲分裂後期：著絲點已經分裂，各有 6 個結構被拉向左、右兩極，但細胞膜尚未分裂。此刻這個單一分裂細胞內共有多少條染色體及多少條姊妹染色單體？",
+        "options": [
+          "6 條染色體及 12 條姊妹染色單體",
+          "6 條染色體及 0 條姊妹染色單體",
+          "12 條染色體及 0 條姊妹染色單體",
+          "12 條染色體及 12 條姊妹染色單體"
+        ],
+        "explanation": "後期著絲點一經分裂，分離的結構即刻成為獨立的子染色體（每極各有 6 條），不再稱為姊妹染色單體（故為 0 條）！此時單一未分裂細胞內共有 12 個獨立著絲點，故染色體數目暫時加倍至 12 條，直至胞質分裂後才回復至每個子細胞 6 條。"
+      }
+    },
+    {
+      "id": "q7_locus_comparison",
+      "difficulty": "star_5xx",
+      "visual_preset": "locus_comparison",
+      "correct_index": 0,
+      "related_terms": ["homologous_chromosomes", "gene_locus", "allele", "gene"],
+      "en": {
+        "question": "In a homozygous dominant plant (TT), both chromosomes of Pair 1 carry the exact same allele T at Locus 1. A student claims these two chromosomes CANNOT be homologous because homologous chromosomes must carry contrasting alleles (T and t). Why is the student's reasoning wrong?",
+        "options": [
+          "Homologous chromosomes carry genes for the same characteristics at the same gene loci; they may carry either the same alleles (homozygous, TT) or different alleles (heterozygous, Tt).",
+          "Homologous chromosomes must always carry identical alleles at every single locus, so TT is the only possible homologous pair.",
+          "Because both chromosomes carry T at Locus 1, they are actually sister chromatids joined by an invisible centromere.",
+          "Any two chromosomes of equal length in a cell are homologous even if they carry genes for totally different characteristics."
+        ],
+        "explanation": "Homology is defined by parental origin (one paternal, one maternal), matching length/shape/centromere position, and carrying genes for the SAME characteristics at the SAME gene loci. Those loci can hold identical alleles (homozygous TT or tt) OR different alleles (heterozygous Tt)."
+      },
+      "zh": {
+        "question": "在一株顯性純合植物（TT）中，第 1 對染色體的兩條成員在基因座 1 均載有完全相同的等位基因 T。有學生聲稱這兩條染色體並非同源染色體，因為同源染色體必須載有不同等位基因（T 與 t）。為甚麼該學生的說法錯誤？",
+        "options": [
+          "同源染色體在相同基因座上載有控制相同特徵的基因；所載的等位基因可以相同（純合 TT）或不同（雜合 Tt）。",
+          "同源染色體在每個基因座都必定載有完全相同的等位基因，因此只有 TT 才是同源染色體對。",
+          "由於兩條染色體在基因座 1 均載有 T，它們其實是由隱形著絲點連接的姊妹染色單體。",
+          "細胞內任何兩條長度相等的染色體，即使載有控制截然不同特徵的基因，亦屬同源染色體。"
+        ],
+        "explanation": "同源染色體的定義取決於來源（一父一母）、相同的長度／形狀／著絲點位置，以及在「相同基因座上載有控制相同特徵的基因」。對應基因座上的等位基因既可相同（純合 TT 或 tt），亦可不同（雜合 Tt）。"
+      }
+    },
+    {
+      "id": "q8_post_crossing_over",
+      "difficulty": "star_5xx",
+      "visual_preset": "post_crossing_over",
+      "correct_index": 3,
+      "related_terms": ["sister_chromatids", "non_sister_chromatids", "homologous_chromosomes", "allele", "centromere"],
+      "en": {
+        "question": "During Prophase I of meiosis, one crossover exchanged the lower-arm segments (R ↔ r) between inner chromatids 1B and 2A. The paternal chromosome now consists of 1A (T, R) and 1B (T, r) joined at one centromere. Which statement is biologically CORRECT?",
+        "options": [
+          "Crossing over occurred between sister chromatids 1A and 1B, doubling the centromere count of the paternal chromosome.",
+          "1A and 1B are no longer sister chromatids because they now carry different alleles (R and r) at Locus 2.",
+          "Breaking and rejoining the DNA arms has turned this homologous pair into 4 independent chromosomes.",
+          "1A and 1B are still sister chromatids joined at one centromere, but they are no longer genetically identical due to crossing over between non-sister chromatids."
+        ],
+        "explanation": "Crossing over takes place between NON-SISTER chromatids (1B and 2A) of homologous chromosomes without changing centromere or chromosome counts (still 2 chromosomes). Afterwards, 1A and 1B remain sister chromatids joined at 1 centromere, but they are no longer 100% genetically identical (1A carries R while 1B now carries r)!"
+      },
+      "zh": {
+        "question": "在減數分裂前期 I，內側染色單體 1B 與 2A 發生一次互換，交換了下臂片段（R ↔ r）。結果父源染色體由連於同一著絲點的 1A（T、R）及 1B（T、r）組成。下列哪項敘述在生物學上正確？",
+        "options": [
+          "互換發生於姊妹染色單體 1A 與 1B 之間，並令父源染色體的著絲點數目加倍。",
+          "由於 1A 與 1B 在基因座 2 載有不同的等位基因（R 與 r），它們已不再是姊妹染色單體。",
+          "DNA 臂斷裂及重新接合後，這對同源染色體已變成 4 條獨立染色體。",
+          "1A 與 1B 仍連於同一個著絲點，故依然是姊妹染色單體，但因非姊妹染色單體間發生了互換而不再遺傳相同。"
+        ],
+        "explanation": "互換發生於同源染色體的「非姊妹染色單體」（1B 與 2A）之間，且不會改變著絲點或染色體數目（仍為 2 條染色體）。互換後，1A 與 1B 依然連於同一個著絲點，故仍屬姊妹染色單體，但已不再 100% 遺傳相同（1A 載有 R 而 1B 現載有 r）！"
+      }
+    },
+    {
+      "id": "q9_organ_differentiation",
+      "difficulty": "dse_trap",
+      "visual_preset": "organ_differentiation",
+      "correct_index": 1,
+      "related_terms": ["cell_differentiation", "gene", "dna", "ploidy_state"],
+      "en": {
+        "question": "In the same healthy person, a pancreatic islet cell secretes insulin while a skeletal muscle cell contains abundant contractile myosin filaments and never secretes insulin. Which explanation BEST accounts for this difference?",
+        "options": [
+          "During embryonic development, the skeletal muscle cell discarded its insulin gene while the pancreatic islet cell discarded its myosin gene.",
+          "Both cells contain the exact same complete set of genes (originating from one zygote by mitosis), but different subsets of genes are switched on or off, leading to synthesis of different proteins.",
+          "Pancreatic islet cells are formed by meiosis whereas skeletal muscle cells are formed by mitosis, giving them different chromosome sets.",
+          "Skeletal muscle cells lack a nucleus and therefore cannot store genes for hormonal secretion."
+        ],
+        "explanation": "All nucleated body cells of the same individual originate from the same zygote via mitotic cell division, so both pancreatic islet cells and skeletal muscle cells contain the exact same complete set of genes (including both the insulin gene and the myosin gene). Their distinct structures and proteins result from differential gene expression: the insulin gene is switched ON only in pancreatic islet cells, whereas the myosin gene is switched ON only in skeletal muscle cells."
+      },
+      "zh": {
+        "question": "在同一個健康人體內，胰島細胞會分泌胰島素，而骨骼肌細胞則含有大量收縮蛋白（肌球蛋白）絲且從不分泌胰島素。下列哪項解釋最能說明這項差異？",
+        "options": [
+          "在胚胎發育過程中，骨骼肌細胞丟棄了胰島素基因，而胰島細胞則丟棄了肌球蛋白基因。",
+          "兩種細胞均含有完全相同的整套基因（由同一個受精卵經有絲分裂產生），但因開啟及關閉的基因組合不同，從而合成不同的蛋白質。",
+          "胰島細胞由減數分裂產生，而骨骼肌細胞由有絲分裂產生，故兩者具有不同的染色體組。",
+          "骨骼肌細胞缺乏細胞核，因此無法儲存負責激素分泌的基因。"
+        ],
+        "explanation": "同一個體所有具細胞核的體細胞均由同一個受精卵經有絲細胞分裂衍生而成，因此胰島細胞和骨骼肌細胞都載有完全相同的整套基因（同時包含胰島素基因及肌球蛋白基因）。兩者的結構與蛋白質差異源於選擇性基因表現：胰島素基因僅於胰島細胞中開啟，而肌球蛋白基因僅於骨骼肌細胞中開啟。"
+      }
+    },
+    {
+      "id": "q10_allele_to_phenotype",
+      "difficulty": "star_5xx",
+      "visual_preset": "allele_to_phenotype",
+      "correct_index": 2,
+      "related_terms": ["genotype_phenotype", "allele", "gene", "dna"],
+      "en": {
+        "question": "In our 24-bp stem height gene segment, Allele T has mRNA codon 5 = GCC (coding for Ala), whereas Allele t has mRNA codon 5 = ACC (coding for Thr). Which explanation MOST accurately links this base difference to enzyme function and explains why a heterozygous Tt plant still has a tall stem?",
+        "options": [
+          "Allele T directly folds into a tall-stem enzyme without transcription, and in Tt it physically eliminates allele t from the maternal chromosome.",
+          "Both alleles produce the exact same enzyme conformation regardless of the Ala → Thr substitution; a Tt plant is tall simply because it has more chromosomes than a tt plant.",
+          "The altered mRNA codon specifies a different amino acid (Ala vs Thr), changing polypeptide folding and active site shape (functional enzyme from T vs non-functional enzyme from t); in Tt, allele t remains intact, but allele T alone produces sufficient functional enzyme for a tall stem.",
+          "Because codon 5 changes from GCC to ACC, allele t prevents ribosomes from translating any mRNA in the cell, causing both homologous chromosomes to condense permanently."
+        ],
+        "explanation": "A different DNA base sequence produces a different mRNA codon (GCC vs ACC), inserting a different amino acid (Ala vs Thr) during translation at ribosomes. This alters the polypeptide's 3D folding and active site shape: Allele T yields a functional growth-promoting enzyme, while Allele t yields a non-functional enzyme. In a heterozygous Tt plant, allele t is NOT destroyed or silenced out of existence — the plant is tall because the single dominant allele T still directs synthesis of sufficient functional enzyme!"
+      },
+      "zh": {
+        "question": "在 24 個鹼基對的莖高基因示意片段中，等位基因 T 的第 5 個 mRNA 密碼子為 GCC（對應丙氨酸 Ala），而等位基因 t 的第 5 個 mRNA 密碼子為 ACC（對應蘇氨酸 Thr）。下列哪項解釋最準確地把此鹼基差異連繫至酶的功能，並說明為何雜合子 Tt 仍表現高莖？",
+        "options": [
+          "等位基因 T 無須轉錄便直接摺疊成高莖酶，並在 Tt 中把母源染色體上的等位基因 t 物理移除。",
+          "不論 Ala 換成 Thr 與否，兩個等位基因均會產生形狀完全相同的酶；Tt 呈高莖純粹因為它比 tt 擁有更多染色體。",
+          "改變後的 mRNA 密碼子決定了不同的氨基酸（Ala 對 Thr），從而改變多肽的立體摺疊及活性部位形狀（T 產生功能性酶，t 產生無功能酶）；在 Tt 中，等位基因 t 完整保留，但單一個等位基因 T 已能產生足夠的功能性酶使莖部伸長。",
+          "由於第 5 個密碼子由 GCC 變成 ACC，等位基因 t 會阻止核糖體轉譯細胞內任何 mRNA，令同源染色體永久捲縮。"
+        ],
+        "explanation": "不同的 DNA 鹼基序列會轉錄出不同的 mRNA 密碼子（GCC 對 ACC），在核糖體轉譯時插入不同的氨基酸（Ala 對 Thr），從而改變多肽的三維摺疊及活性部位形狀：等位基因 T 產生具功能的促進生長酶，而等位基因 t 產生無功能酶。在雜合子 Tt 植物中，等位基因 t 並沒有被破壞或消失——植物呈高莖是因為單一個顯性等位基因 T 已足以指導合成足夠數量的功能性酶！"
+      }
+    }
+  ]
+}
