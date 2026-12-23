@@ -364,6 +364,36 @@
         "explanation": "若基因突變導致一個或多個氨基酸改變，或令多肽過早截短，多肽（鏈）的捲曲和摺疊便會受影響，改變其三維立體形狀。酶的活性部位將不再與底物契合而失去功能；異常血紅蛋白亦可能聚集成纖維而令紅血球變形。",
         "key_rule": "氨基酸序列改變（或過早截短）→ 三維立體形狀／活性部位改變 → 無功能或異常蛋白質 → 表現型改變。"
       }
+    },
+    "folding_same_aa": {
+      "en": {
+        "title": "Why Identical Amino Acids in a Different Sequence Form a Different 3D Protein",
+        "explanation": "Polypeptide A and Polypeptide B contain the EXACT SAME 8 amino acids (1×Met, 2×Ala, 1×Phe, 1×Glu, 1×Leu, 1×Gly, 1×Lys), yet they fold into completely different 3D shapes! Because different amino acids have different chemical properties — for example, oppositely charged Glu (−) and Lys (+) attract each other, while water-repelling Phe (●) and Leu (●) cluster inward together — changing the order (sequence) changes WHERE along the chain those attractions pull. In Chain A, long-range pulls between positions 4↔8 and 3↔6 create a compact enzyme with a matching active site; in Chain B, putting Glu (−) and Lys (+) adjacent at positions 2↔3 and moving Phe/Leu to positions 5↔8 bends the chain into an elongated S-shape that can no longer bind the same substrate.",
+        "key_rule": "HKDSE Key Principle: Protein 3D shape is determined by the EXACT SEQUENCE (order) of amino acids — not merely which amino acids are present — because sequence dictates where attractive and bonding interactions form during folding."
+      },
+      "zh": {
+        "title": "為何「完全相同的氨基酸」換了排列次序，會摺疊成不同 3D 蛋白質？",
+        "explanation": "多肽鏈 A 與多肽鏈 B 使用完全相同的 8 個氨基酸（1×Met、2×Ala、1×Phe、1×Glu、1×Leu、1×Gly、1×Lys），卻摺疊出截然不同的三維立體形狀！原因在於不同氨基酸帶有不同化學性質——例如帶相反電荷的 Glu（−）與 Lys（+）互相吸引，而疏水（排斥水）的 Phe（●）與 Leu（●）會傾向向內靠攏。改變排列次序（序列）就會改變這些吸引力在肽鏈上的作用位置：在鏈 A 中，第 4↔8 位與第 3↔6 位的跨距吸引拉出緊湊球狀及契合底物的活性部位；在鏈 B 中，Glu（−）與 Lys（+）變成緊鄰的第 2↔3 位，而 Phe／Leu 移至第 5↔8 位，令整條鏈摺成狹長 S 形，完全失去原本的活性部位形狀！",
+        "key_rule": "HKDSE 核心原理：決定蛋白質三維立體形狀的不是「用了哪些氨基酸」，而是氨基酸的「準確排列次序（序列）」——序列決定了摺疊時吸引力與連結在肽鏈何處發生。"
+      }
+    }
+  },
+  "same_aa_sequence_demo": {
+    "seq_a": ["Met", "Ala", "Phe", "Glu", "Ala", "Leu", "Gly", "Lys"],
+    "seq_b": ["Met", "Glu", "Lys", "Ala", "Phe", "Ala", "Gly", "Leu"],
+    "en": {
+      "ingredients_label": "Identical 8 amino acids in both chains: 1×Met, 2×Ala, 1×Phe, 1×Glu(−), 1×Leu, 1×Gly, 1×Lys(+)",
+      "chain_a_title": "Polypeptide A (Sequence A)",
+      "chain_a_note": "Glu(−) #4 ↔ Lys(+) #8 & Phe #3 ↔ Leu #6 pull across centre → Compact Enzyme A",
+      "chain_b_title": "Polypeptide B (Same 8 AAs, New Order!)",
+      "chain_b_note": "Glu(−) #2 ↔ Lys(+) #3 snap at left; Phe #5 ↔ Leu #8 hook right → Elongated Protein B"
+    },
+    "zh": {
+      "ingredients_label": "兩條鏈使用完全相同的 8 個氨基酸：1×Met、2×Ala、1×Phe、1×Glu(−)、1×Leu、1×Gly、1×Lys(+)",
+      "chain_a_title": "多肽鏈 A（排列次序 A）",
+      "chain_a_note": "Glu(−) 第4位 ↔ Lys(+) 第8位、Phe 第3位 ↔ Leu 第6位跨距拉近 → 緊湊酶 A",
+      "chain_b_title": "多肽鏈 B（相同 8 個氨基酸，換次序！）",
+      "chain_b_note": "Glu(−) 第2位 ↔ Lys(+) 第3位左端急彎；Phe 第5位 ↔ Leu 第8位右端成鉤 → S 形蛋白 B"
     }
   },
   "mutation_presets": [
