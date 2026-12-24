@@ -368,32 +368,78 @@
     "folding_same_aa": {
       "en": {
         "title": "Why Identical Amino Acids in a Different Sequence Form a Different 3D Protein",
-        "explanation": "Polypeptide A and Polypeptide B contain the EXACT SAME 8 amino acids (1×Met, 2×Ala, 1×Phe, 1×Glu, 1×Leu, 1×Gly, 1×Lys), yet they fold into completely different 3D shapes! Because different amino acids have different chemical properties — for example, oppositely charged Glu (−) and Lys (+) attract each other, while water-repelling Phe (●) and Leu (●) cluster inward together — changing the order (sequence) changes WHERE along the chain those attractions pull. In Chain A, long-range pulls between positions 4↔8 and 3↔6 create a compact enzyme with a matching active site; in Chain B, putting Glu (−) and Lys (+) adjacent at positions 2↔3 and moving Phe/Leu to positions 5↔8 bends the chain into an elongated S-shape that can no longer bind the same substrate.",
-        "key_rule": "HKDSE Key Principle: Protein 3D shape is determined by the EXACT SEQUENCE (order) of amino acids — not merely which amino acids are present — because sequence dictates where attractive and bonding interactions form during folding."
+        "explanation": "Polypeptide A and Polypeptide B contain the EXACT SAME 8 amino acids (1×Met, 2×Ala, 1×Phe, 1×Glu, 1×Leu, 1×Gly, 1×Lys), yet they fold into radically different 3D shapes! Because oppositely charged Glu (−) and Lys (+) attract each other while water-repelling Phe (●) and Leu (●) cluster together, changing the amino acid order changes WHERE along the chain those forces pull. In Chain A, cross-chain pulls (#4↔#8 and #3↔#6) fold the polypeptide into a compact globular enzyme with an active-site pocket that binds the substrate. In Chain B, putting those pairs at different positions creates an extended fibrous strand, a tall zippered hairpin, or an S-shaped double loop — none of which fit the same substrate! Try swapping any two amino acids in Chain B to see how sequence controls 3D shape.",
+        "key_rule": "HKDSE Key Principle: Protein 3D shape is determined by the EXACT SEQUENCE (order) of amino acids — not merely which amino acids are present — because sequence dictates where attractive interactions pull and fold the chain."
       },
       "zh": {
         "title": "為何「完全相同的氨基酸」換了排列次序，會摺疊成不同 3D 蛋白質？",
-        "explanation": "多肽鏈 A 與多肽鏈 B 使用完全相同的 8 個氨基酸（1×Met、2×Ala、1×Phe、1×Glu、1×Leu、1×Gly、1×Lys），卻摺疊出截然不同的三維立體形狀！原因在於不同氨基酸帶有不同化學性質——例如帶相反電荷的 Glu（−）與 Lys（+）互相吸引，而疏水（排斥水）的 Phe（●）與 Leu（●）會傾向向內靠攏。改變排列次序（序列）就會改變這些吸引力在肽鏈上的作用位置：在鏈 A 中，第 4↔8 位與第 3↔6 位的跨距吸引拉出緊湊球狀及契合底物的活性部位；在鏈 B 中，Glu（−）與 Lys（+）變成緊鄰的第 2↔3 位，而 Phe／Leu 移至第 5↔8 位，令整條鏈摺成狹長 S 形，完全失去原本的活性部位形狀！",
-        "key_rule": "HKDSE 核心原理：決定蛋白質三維立體形狀的不是「用了哪些氨基酸」，而是氨基酸的「準確排列次序（序列）」——序列決定了摺疊時吸引力與連結在肽鏈何處發生。"
+        "explanation": "多肽鏈 A 與多肽鏈 B 使用完全相同的 8 個氨基酸（1×Met、2×Ala、1×Phe、1×Glu、1×Leu、1×Gly、1×Lys），卻摺疊出截然不同的三維立體形狀！原因在於帶相反電荷的 Glu（−）與 Lys（+）互相吸引，而疏水（排斥水）的 Phe（●）與 Leu（●）傾向靠攏；改變排列次序（序列）就會改變這些吸引力在肽鏈上的拉扯位置。在鏈 A 中，跨距吸引（第 4↔8 位與第 3↔6 位）把肽鏈拉成緊湊球狀，形成契合底物的活性部位；在鏈 B 中，改變次序會形成扁平長條纖維狀、直立髮夾狀或雙環 S 形，均無法與同一底物結合！你更可以直接點擊鏈 B 任意兩個氨基酸互換位置，即時觀察 3D 形狀的改變。",
+        "key_rule": "HKDSE 核心原理：決定蛋白質三維立體形狀的不是「用了哪些氨基酸」，而是氨基酸的「準確排列次序（序列）」——序列決定了摺疊時吸引力在肽鏈何處拉扯與彎曲。"
       }
     }
   },
   "same_aa_sequence_demo": {
     "seq_a": ["Met", "Ala", "Phe", "Glu", "Ala", "Leu", "Gly", "Lys"],
-    "seq_b": ["Met", "Glu", "Lys", "Ala", "Phe", "Ala", "Gly", "Leu"],
+    "seq_b": ["Met", "Glu", "Lys", "Ala", "Gly", "Ala", "Phe", "Leu"],
+    "presets_b": [
+      {
+        "id": "extended_ribbon",
+        "seq": ["Met", "Glu", "Lys", "Ala", "Gly", "Ala", "Phe", "Leu"],
+        "en": {
+          "label": "Extended Strand",
+          "shape_tag": "Open Extended Strand",
+          "note": "Attracting pairs sit side-by-side (#2↔#3, #7↔#8) → no long-range pull → stays long & flat!"
+        },
+        "zh": {
+          "label": "長條纖維狀",
+          "shape_tag": "伸展長條形狀",
+          "note": "相吸配對緊鄰於兩端（#2↔#3、#7↔#8）→ 欠缺跨距拉扯 → 維持扁平長條狀！"
+        }
+      },
+      {
+        "id": "tall_hairpin",
+        "seq": ["Met", "Phe", "Glu", "Ala", "Gly", "Ala", "Lys", "Leu"],
+        "en": {
+          "label": "Tall Hairpin",
+          "shape_tag": "Tall Zippered Hairpin",
+          "note": "Both pairs span end-to-end (#2↔#8, #3↔#7) → zips both halves into a narrow upright hairpin!"
+        },
+        "zh": {
+          "label": "直立髮夾狀",
+          "shape_tag": "窄長直立髮夾",
+          "note": "兩組配對由頭至尾拉近（#2↔#8、#3↔#7）→ 把整條肽鏈對摺拉緊成直立髮夾！"
+        }
+      },
+      {
+        "id": "double_loop",
+        "seq": ["Met", "Glu", "Ala", "Lys", "Phe", "Ala", "Gly", "Leu"],
+        "en": {
+          "label": "Double-Loop S-Shape",
+          "shape_tag": "Double-Loop S-Shape",
+          "note": "Two separate loops (#2↔#4 upward, #5↔#8 downward) → bends into an S-shaped protein!"
+        },
+        "zh": {
+          "label": "雙環 S 形",
+          "shape_tag": "雙環 S 形結構",
+          "note": "左右形成兩個獨立彎環（#2↔#4 向上、#5↔#8 向下）→ 摺成 S 形蛋白！"
+        }
+      }
+    ],
     "en": {
-      "ingredients_label": "Identical 8 amino acids in both chains: 1×Met, 2×Ala, 1×Phe, 1×Glu(−), 1×Leu, 1×Gly, 1×Lys(+)",
-      "chain_a_title": "Polypeptide A (Sequence A)",
-      "chain_a_note": "Glu(−) #4 ↔ Lys(+) #8 & Phe #3 ↔ Leu #6 pull across centre → Compact Enzyme A",
+      "ingredients_label": "100% Identical 8 Amino Acids in Both Chains: 1×Met, 2×Ala, 1×Phe(●), 1×Glu(−), 1×Leu(●), 1×Gly, 1×Lys(+)",
+      "chain_a_title": "Polypeptide A (Reference Enzyme)",
+      "chain_a_shape": "Compact Globular Enzyme (Active Site)",
+      "chain_a_note": "Cross-chain pulls (#4↔#8 & #3↔#6) fold Chain A into a compact pocket!",
       "chain_b_title": "Polypeptide B (Same 8 AAs, New Order!)",
-      "chain_b_note": "Glu(−) #2 ↔ Lys(+) #3 snap at left; Phe #5 ↔ Leu #8 hook right → Elongated Protein B"
+      "chain_b_note": "Changing the order moves the pulling forces → different 3D shape!"
     },
     "zh": {
-      "ingredients_label": "兩條鏈使用完全相同的 8 個氨基酸：1×Met、2×Ala、1×Phe、1×Glu(−)、1×Leu、1×Gly、1×Lys(+)",
-      "chain_a_title": "多肽鏈 A（排列次序 A）",
-      "chain_a_note": "Glu(−) 第4位 ↔ Lys(+) 第8位、Phe 第3位 ↔ Leu 第6位跨距拉近 → 緊湊酶 A",
+      "ingredients_label": "兩條鏈使用 100% 完全相同的 8 個氨基酸：1×Met、2×Ala、1×Phe(●)、1×Glu(−)、1×Leu(●)、1×Gly、1×Lys(+)",
+      "chain_a_title": "多肽鏈 A（對照酶序列）",
+      "chain_a_shape": "緊湊球狀酶（具活性部位）",
+      "chain_a_note": "跨距拉扯（#4↔#8 與 #3↔#6）把鏈 A 摺成具凹槽活性部位的球狀酶！",
       "chain_b_title": "多肽鏈 B（相同 8 個氨基酸，換次序！）",
-      "chain_b_note": "Glu(−) 第2位 ↔ Lys(+) 第3位左端急彎；Phe 第5位 ↔ Leu 第8位右端成鉤 → S 形蛋白 B"
+      "chain_b_note": "改變排列次序會改變吸引力作用位置 → 摺出截然不同的 3D 形狀！"
     }
   },
   "mutation_presets": [
